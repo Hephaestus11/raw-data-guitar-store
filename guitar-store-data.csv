@@ -1,0 +1,1001 @@
+id,brand,model,category,wood_type,condition,payment_method,branch_location,price,quantity,customer_rating,sale_date,delivery_date
+1,Gibson,RG,Acoustic,Rosewood,New,Credit Card,Imus,90230.85,7,4,5/10/2025,5/21/2024
+2,PRS,Stratocaster,Acoustic,Rosewood,Used,Credit Card,Dasma,27059.94,8,4,9/20/2024,2/4/2024
+3,Ibanez,Flaying V,Acoustic,Mahogany,Used,Credit Card,Tanza,28081.21,4,5,9/16/2024,7/7/2025
+4,Gibson,Les Paul,Electric,Alder,Used,PayPal,Tanza,20013.71,8,3,7/31/2024,2/16/2025
+5,Gibson,Les Paul,Electric,Maple,Used,Cash,Trece,41260.16,2,2,5/7/2026,11/2/2024
+6,Gibson,Les Paul,Acoustic,Mahogany,New,PayPal,Dasma,76726.35,7,2,4/30/2025,2/12/2026
+7,PRS,RG,Bass,Mahogany,Used,Cash,Dasma,90516.79,5,3,8/13/2024,1/26/2026
+8,Ibanez,RG,Acoustic,Maple,New,PayPal,Dasma,64634.5,3,4,2/9/2024,5/14/2024
+9,Ibanez,Flaying V,Bass,Maple,Used,Credit Card,Dasma,86265.3,3,4,6/15/2025,3/11/2025
+10,Fender,Stratocaster,Electric,Maple,New,PayPal,Trece,78028.1,9,3,9/17/2024,12/20/2025
+11,Gibson,Stratocaster,Electric,Maple,Used,Credit Card,Imus,71902.08,5,1,4/18/2024,5/11/2025
+12,PRS,RG,Acoustic,Maple,Used,PayPal,Trece,75553.16,3,2,1/26/2024,1/23/2024
+13,Gibson,Flaying V,Electric,Maple,Refurbished,Credit Card,Dasma,28941.78,4,2,9/12/2024,12/9/2024
+14,Fender,Les Paul,Electric,Maple,New,Credit Card,Imus,41053.18,5,5,11/23/2024,4/1/2026
+15,Ibanez,Les Paul,Acoustic,Mahogany,New,Cash,Tanza,38527.99,2,4,1/3/2024,3/6/2026
+16,PRS,Les Paul,Electric,Mahogany,Used,PayPal,Bacoor,53194.92,1,5,7/9/2024,4/26/2026
+17,Gibson,Stratocaster,Acoustic,Mahogany,New,PayPal,Tanza,84632.19,9,1,1/1/2026,2/19/2024
+18,Yamaha,Stratocaster,Acoustic,Alder,New,Credit Card,Imus,61623.2,10,5,5/6/2026,1/13/2026
+19,Fender,Flaying V,Electric,Maple,Refurbished,Cash,Trece,57937.24,5,2,12/7/2025,5/4/2026
+20,PRS,Les Paul,Bass,Mahogany,New,Credit Card,Imus,57639.17,4,1,3/23/2026,4/15/2024
+21,Yamaha,Les Paul,Acoustic,Mahogany,New,PayPal,Bacoor,7034.91,3,5,7/23/2025,5/20/2025
+22,Fender,Stratocaster,Acoustic,Rosewood,Used,PayPal,Dasma,61040.84,2,2,5/7/2026,7/10/2025
+23,Fender,Flaying V,Bass,Mahogany,Refurbished,Credit Card,Imus,80412.28,10,4,8/17/2025,3/7/2025
+24,PRS,RG,Acoustic,Rosewood,Refurbished,PayPal,Trece,93257.94,4,1,4/19/2024,11/25/2024
+25,Ibanez,Stratocaster,Bass,Rosewood,Used,Cash,Dasma,90083.67,6,3,5/18/2025,7/2/2024
+26,PRS,Les Paul,Acoustic,Maple,New,Credit Card,Imus,88324.67,8,1,3/24/2025,8/26/2025
+27,Yamaha,RG,Electric,Maple,Refurbished,Cash,Imus,50499.51,5,1,9/1/2025,1/15/2026
+28,Ibanez,Flaying V,Acoustic,Maple,Used,PayPal,Bacoor,39823.03,4,3,3/15/2026,10/3/2024
+29,Yamaha,Flaying V,Bass,Alder,Used,Credit Card,Dasma,77181.7,2,2,3/28/2025,3/14/2025
+30,Ibanez,Les Paul,Electric,Rosewood,Used,Credit Card,Trece,70133.02,8,5,3/22/2025,3/11/2026
+31,PRS,RG,Electric,Mahogany,New,Cash,Imus,33865.92,5,4,5/29/2024,4/4/2024
+32,Ibanez,Flaying V,Electric,Mahogany,Used,Credit Card,Tanza,7041.99,8,1,11/5/2024,7/21/2025
+33,Yamaha,Les Paul,Bass,Maple,Used,PayPal,Tanza,5362.99,6,5,3/27/2025,11/29/2024
+34,Ibanez,Les Paul,Electric,Mahogany,New,Credit Card,Tanza,84243.28,4,3,2/29/2024,12/11/2024
+35,Yamaha,Stratocaster,Bass,Alder,Used,Credit Card,Trece,90783.48,4,1,10/3/2025,8/4/2025
+36,PRS,Stratocaster,Acoustic,Alder,Refurbished,PayPal,Imus,9293.09,9,5,4/7/2026,12/1/2025
+37,Fender,RG,Acoustic,Rosewood,Used,Cash,Dasma,63252.59,9,4,8/24/2024,6/18/2024
+38,Ibanez,Flaying V,Bass,Mahogany,Used,Credit Card,Imus,42153.16,9,5,3/10/2025,12/17/2024
+39,Gibson,Les Paul,Acoustic,Mahogany,Refurbished,PayPal,Bacoor,48420.69,2,3,1/8/2025,2/5/2024
+40,PRS,Flaying V,Electric,Rosewood,New,Credit Card,Tanza,43388.43,5,3,3/20/2024,1/5/2025
+41,Yamaha,Flaying V,Bass,Mahogany,Used,PayPal,Tanza,50189.12,10,2,3/23/2024,3/7/2024
+42,PRS,Les Paul,Acoustic,Mahogany,Refurbished,Credit Card,Imus,82034.75,7,1,6/18/2024,3/14/2026
+43,PRS,Les Paul,Electric,Mahogany,New,Cash,Trece,26349.18,5,3,10/30/2025,5/7/2024
+44,Ibanez,RG,Electric,Rosewood,Used,Credit Card,Tanza,21301.62,9,5,12/26/2025,3/9/2026
+45,Ibanez,Stratocaster,Bass,Mahogany,Refurbished,Credit Card,Trece,46759.52,9,1,3/28/2026,1/28/2026
+46,Yamaha,Les Paul,Acoustic,Alder,New,Credit Card,Dasma,73781.8,8,5,1/8/2024,7/28/2025
+47,Yamaha,Stratocaster,Acoustic,Alder,Used,Credit Card,Dasma,51270.22,5,2,11/14/2025,4/25/2026
+48,Ibanez,RG,Electric,Rosewood,New,PayPal,Bacoor,26024.27,5,5,9/20/2025,1/26/2026
+49,PRS,Stratocaster,Bass,Mahogany,New,Credit Card,Trece,11192.34,2,5,3/19/2025,1/8/2025
+50,Yamaha,Les Paul,Bass,Maple,Refurbished,Cash,Tanza,18277.68,4,3,5/15/2024,2/16/2024
+51,Fender,Flaying V,Bass,Rosewood,Used,PayPal,Imus,7325.07,7,5,5/23/2024,5/3/2024
+52,Ibanez,RG,Bass,Maple,New,PayPal,Trece,75904.98,9,2,12/2/2024,10/16/2025
+53,Yamaha,Stratocaster,Bass,Mahogany,Used,Credit Card,Dasma,12609.67,10,5,10/23/2024,6/26/2024
+54,Yamaha,RG,Bass,Rosewood,Used,PayPal,Trece,86977.17,10,1,5/21/2024,4/13/2024
+55,Fender,Flaying V,Acoustic,Mahogany,New,Cash,Trece,94498.16,5,1,3/20/2024,8/26/2024
+56,Fender,Flaying V,Electric,Alder,Used,PayPal,Tanza,32645.55,9,1,4/19/2025,7/7/2025
+57,Yamaha,Flaying V,Acoustic,Mahogany,Used,Credit Card,Tanza,65013.26,10,4,1/20/2026,3/11/2025
+58,Yamaha,RG,Acoustic,Alder,New,Credit Card,Imus,71923.64,3,4,12/3/2024,2/28/2026
+59,Ibanez,RG,Acoustic,Mahogany,New,Cash,Imus,17339.54,4,1,7/26/2024,7/14/2025
+60,PRS,Flaying V,Bass,Alder,New,PayPal,Tanza,98701.58,4,3,3/17/2024,8/28/2025
+61,Gibson,Flaying V,Acoustic,Alder,Used,PayPal,Imus,49043.74,8,4,1/7/2024,10/29/2024
+62,Fender,Stratocaster,Electric,Maple,New,Credit Card,Trece,65521.24,10,1,8/6/2024,3/16/2026
+63,Fender,Les Paul,Acoustic,Maple,New,Credit Card,Dasma,81533.68,10,3,12/15/2024,1/8/2025
+64,PRS,Flaying V,Acoustic,Alder,Used,Credit Card,Dasma,23645.0,6,4,10/12/2025,4/16/2025
+65,Yamaha,RG,Bass,Alder,Refurbished,Credit Card,Imus,12228.91,5,3,2/22/2025,3/15/2026
+66,Gibson,Les Paul,Bass,Alder,New,Credit Card,Bacoor,75646.23,3,3,9/22/2024,4/7/2025
+67,Gibson,Les Paul,Electric,Alder,New,Cash,Dasma,25831.45,6,3,7/25/2025,10/30/2025
+68,Yamaha,Les Paul,Bass,Mahogany,Used,Credit Card,Tanza,61726.94,7,4,5/7/2024,4/3/2026
+69,Fender,Les Paul,Electric,Maple,Used,PayPal,Trece,84025.46,10,3,7/16/2024,8/29/2024
+70,Fender,Les Paul,Bass,Rosewood,Used,Cash,Bacoor,18425.2,2,2,11/2/2024,2/5/2024
+71,PRS,Les Paul,Bass,Mahogany,Used,PayPal,Imus,24398.97,8,1,12/17/2024,12/27/2024
+72,Gibson,Stratocaster,Bass,Alder,New,PayPal,Tanza,57443.58,5,4,7/5/2024,8/12/2025
+73,PRS,RG,Bass,Alder,New,Cash,Imus,37387.34,7,1,11/23/2024,2/20/2026
+74,PRS,Stratocaster,Electric,Rosewood,Used,Credit Card,Imus,76163.04,5,1,7/6/2025,4/1/2026
+75,Ibanez,Stratocaster,Acoustic,Alder,Used,Cash,Imus,89934.31,10,5,6/10/2025,12/18/2025
+76,Ibanez,Stratocaster,Electric,Mahogany,Refurbished,Cash,Bacoor,29662.18,4,4,9/5/2024,7/25/2024
+77,PRS,Les Paul,Bass,Alder,Used,PayPal,Bacoor,55325.97,4,3,3/6/2026,1/15/2026
+78,PRS,Les Paul,Acoustic,Rosewood,Refurbished,Credit Card,Tanza,63331.16,8,2,9/1/2025,10/12/2024
+79,Ibanez,Les Paul,Acoustic,Maple,New,PayPal,Bacoor,67188.2,4,3,4/6/2025,8/6/2025
+80,PRS,RG,Electric,Maple,New,Credit Card,Dasma,53943.63,10,2,5/4/2024,3/17/2026
+81,Gibson,Les Paul,Electric,Mahogany,Used,Credit Card,Dasma,41517.17,10,5,12/22/2024,1/3/2026
+82,Yamaha,Stratocaster,Acoustic,Rosewood,Refurbished,Cash,Tanza,69449.89,6,3,2/27/2024,10/26/2024
+83,Ibanez,Les Paul,Electric,Maple,Refurbished,Credit Card,Dasma,76023.47,10,4,1/7/2024,7/19/2025
+84,Gibson,Stratocaster,Bass,Rosewood,New,PayPal,Dasma,89820.13,4,3,9/5/2024,12/9/2025
+85,Fender,Les Paul,Acoustic,Alder,Used,Credit Card,Dasma,67579.25,2,5,3/17/2024,3/8/2024
+86,Yamaha,Les Paul,Electric,Mahogany,Refurbished,Cash,Trece,70842.21,4,5,1/9/2024,4/29/2024
+87,Gibson,Les Paul,Acoustic,Maple,Used,Cash,Bacoor,46323.18,8,3,1/6/2025,5/27/2025
+88,PRS,Stratocaster,Acoustic,Maple,Refurbished,Cash,Imus,80976.23,5,1,5/4/2026,1/22/2025
+89,Ibanez,RG,Bass,Mahogany,Used,PayPal,Dasma,99070.8,1,2,2/15/2025,12/7/2025
+90,PRS,Stratocaster,Acoustic,Rosewood,Refurbished,Cash,Trece,21923.59,8,4,7/1/2025,9/3/2025
+91,PRS,Flaying V,Bass,Rosewood,Refurbished,PayPal,Dasma,18261.28,10,5,4/11/2024,6/1/2025
+92,PRS,Stratocaster,Electric,Maple,Refurbished,Cash,Trece,7175.7,6,5,6/10/2025,1/7/2024
+93,Ibanez,Stratocaster,Electric,Mahogany,Refurbished,PayPal,Dasma,92075.78,3,3,9/1/2024,11/14/2025
+94,Ibanez,RG,Acoustic,Rosewood,Refurbished,PayPal,Trece,13476.96,8,4,3/15/2024,7/23/2024
+95,Gibson,RG,Acoustic,Alder,Used,Credit Card,Tanza,77035.49,8,5,8/2/2025,7/10/2024
+96,Yamaha,Les Paul,Bass,Rosewood,New,Cash,Imus,81851.5,9,3,3/26/2026,4/10/2026
+97,Gibson,Les Paul,Bass,Alder,Refurbished,Cash,Trece,72278.69,3,5,6/6/2025,9/25/2025
+98,PRS,Les Paul,Bass,Maple,Refurbished,PayPal,Tanza,51427.25,3,4,8/5/2025,7/29/2024
+99,PRS,Stratocaster,Electric,Maple,Refurbished,Credit Card,Tanza,62165.98,7,5,3/26/2024,10/23/2025
+100,Ibanez,RG,Acoustic,Maple,New,PayPal,Dasma,62905.97,4,1,4/26/2024,3/10/2026
+101,PRS,Les Paul,Electric,Maple,Refurbished,Credit Card,Dasma,67761.34,5,3,11/9/2025,3/19/2026
+102,Ibanez,RG,Acoustic,Maple,Used,Credit Card,Dasma,98551.45,6,2,2/1/2025,8/7/2025
+103,Ibanez,Flaying V,Acoustic,Alder,Refurbished,Cash,Imus,7504.53,10,1,2/2/2025,5/15/2024
+104,Gibson,Stratocaster,Electric,Rosewood,Used,Cash,Tanza,20111.6,1,2,10/24/2024,1/6/2026
+105,Ibanez,Les Paul,Bass,Rosewood,Used,Credit Card,Trece,7829.83,8,1,5/2/2026,12/19/2025
+106,Yamaha,RG,Acoustic,Mahogany,Refurbished,PayPal,Dasma,44596.86,4,2,12/20/2025,3/16/2025
+107,Yamaha,RG,Acoustic,Rosewood,Used,PayPal,Tanza,44709.38,1,3,2/6/2024,8/11/2024
+108,Gibson,RG,Acoustic,Mahogany,Used,Cash,Trece,90816.04,10,1,5/30/2024,2/9/2026
+109,Fender,Stratocaster,Acoustic,Alder,New,Credit Card,Trece,9179.56,4,2,4/21/2024,1/15/2026
+110,Fender,Les Paul,Electric,Mahogany,New,Cash,Tanza,75311.37,8,3,3/8/2025,8/2/2024
+111,PRS,Stratocaster,Acoustic,Mahogany,Used,Credit Card,Dasma,47493.43,1,2,9/13/2024,6/22/2024
+112,PRS,RG,Bass,Maple,Used,PayPal,Tanza,83462.58,9,4,8/5/2025,1/13/2024
+113,Gibson,Flaying V,Bass,Mahogany,Refurbished,PayPal,Imus,99752.0,2,5,6/4/2024,8/10/2025
+114,PRS,RG,Bass,Mahogany,New,PayPal,Trece,5083.18,4,1,2/25/2024,7/6/2024
+115,Yamaha,RG,Bass,Rosewood,Used,PayPal,Dasma,17483.63,6,5,10/1/2025,12/21/2024
+116,Fender,Les Paul,Electric,Maple,Refurbished,PayPal,Bacoor,54581.59,7,4,11/12/2024,3/28/2025
+117,Ibanez,RG,Electric,Maple,New,Cash,Dasma,5721.22,3,1,2/27/2024,2/13/2026
+118,Ibanez,Flaying V,Electric,Mahogany,New,Cash,Trece,97358.19,3,4,4/3/2026,4/28/2026
+119,Gibson,Flaying V,Bass,Rosewood,New,Cash,Trece,31805.69,10,2,1/2/2025,9/10/2024
+120,Yamaha,Flaying V,Bass,Alder,New,Credit Card,Trece,63553.04,7,5,1/14/2025,10/8/2025
+121,Yamaha,Les Paul,Acoustic,Rosewood,Refurbished,PayPal,Trece,14475.2,2,2,10/23/2024,9/2/2024
+122,PRS,Les Paul,Electric,Maple,New,Credit Card,Tanza,76330.63,5,4,3/23/2025,5/2/2026
+123,Gibson,Flaying V,Acoustic,Mahogany,New,Cash,Tanza,84497.91,9,4,6/16/2024,12/14/2025
+124,PRS,Stratocaster,Bass,Rosewood,New,Credit Card,Trece,43607.1,8,2,10/13/2024,8/11/2025
+125,Fender,RG,Acoustic,Maple,New,Credit Card,Trece,12451.44,9,1,1/2/2026,9/13/2025
+126,Fender,RG,Bass,Maple,Refurbished,Cash,Dasma,27863.47,4,5,12/29/2025,2/23/2024
+127,Gibson,RG,Acoustic,Alder,Used,Credit Card,Dasma,28457.51,1,4,2/23/2025,11/26/2025
+128,PRS,Flaying V,Bass,Alder,New,PayPal,Bacoor,55857.3,3,4,7/29/2024,8/9/2024
+129,Yamaha,Les Paul,Electric,Maple,Refurbished,Credit Card,Imus,41090.25,4,2,4/19/2024,10/23/2024
+130,Fender,Stratocaster,Bass,Mahogany,Refurbished,Credit Card,Tanza,6962.94,5,4,9/21/2025,2/11/2024
+131,Yamaha,Flaying V,Bass,Rosewood,Refurbished,Credit Card,Dasma,45021.14,3,4,7/4/2024,6/20/2024
+132,Yamaha,Flaying V,Electric,Mahogany,New,Cash,Dasma,95363.91,2,5,4/6/2025,2/8/2024
+133,Fender,Flaying V,Bass,Mahogany,Refurbished,Cash,Dasma,67391.49,10,3,8/2/2025,10/31/2025
+134,PRS,Les Paul,Electric,Maple,Refurbished,Credit Card,Dasma,30749.78,1,1,9/3/2025,1/18/2026
+135,Gibson,Flaying V,Electric,Mahogany,Refurbished,Cash,Trece,35091.67,3,3,4/27/2025,12/31/2024
+136,PRS,RG,Acoustic,Rosewood,Used,Credit Card,Bacoor,36826.15,4,2,11/14/2024,1/22/2025
+137,Fender,RG,Acoustic,Alder,Used,Cash,Tanza,85148.48,8,1,4/3/2025,7/10/2024
+138,Yamaha,Les Paul,Acoustic,Alder,Refurbished,Credit Card,Dasma,56238.11,9,3,10/1/2024,6/1/2025
+139,Yamaha,RG,Acoustic,Rosewood,New,PayPal,Tanza,87946.64,10,2,1/31/2026,3/5/2025
+140,Fender,Les Paul,Bass,Maple,New,Credit Card,Imus,99304.63,9,4,8/12/2024,5/21/2024
+141,Yamaha,Les Paul,Acoustic,Mahogany,Used,Credit Card,Dasma,91679.29,5,3,5/3/2026,2/28/2025
+142,Yamaha,Flaying V,Acoustic,Rosewood,Used,PayPal,Trece,56082.59,3,5,3/17/2024,3/5/2024
+143,Ibanez,RG,Electric,Mahogany,Used,Credit Card,Imus,51885.95,7,1,11/4/2024,12/19/2025
+144,PRS,Les Paul,Bass,Alder,New,PayPal,Bacoor,56686.43,4,1,6/25/2024,5/25/2024
+145,Fender,Les Paul,Bass,Maple,New,Cash,Trece,7770.13,4,4,5/2/2026,3/30/2024
+146,PRS,Les Paul,Acoustic,Mahogany,Refurbished,Credit Card,Trece,18262.13,1,4,4/21/2025,3/3/2024
+147,PRS,Stratocaster,Electric,Rosewood,New,PayPal,Imus,9735.55,6,5,1/8/2024,1/17/2025
+148,Fender,RG,Acoustic,Rosewood,New,Credit Card,Bacoor,68778.31,2,5,11/27/2025,2/3/2026
+149,Gibson,Flaying V,Bass,Mahogany,New,Credit Card,Dasma,20075.8,10,3,8/31/2025,7/21/2024
+150,Gibson,RG,Acoustic,Rosewood,New,Credit Card,Imus,13991.07,4,4,8/30/2024,6/26/2025
+151,Yamaha,Stratocaster,Electric,Mahogany,New,Credit Card,Tanza,22450.63,7,5,1/8/2026,1/12/2025
+152,Yamaha,RG,Bass,Alder,New,Cash,Dasma,15353.14,3,3,2/27/2026,12/4/2025
+153,Ibanez,Flaying V,Acoustic,Mahogany,Used,PayPal,Imus,66651.54,7,3,2/28/2026,10/30/2025
+154,Fender,Les Paul,Bass,Maple,Refurbished,PayPal,Imus,87077.32,1,3,2/17/2026,3/24/2024
+155,PRS,Les Paul,Bass,Alder,New,PayPal,Bacoor,19449.79,7,4,6/17/2025,3/5/2024
+156,Fender,Flaying V,Electric,Mahogany,Used,Cash,Trece,36213.59,1,2,6/20/2025,7/2/2024
+157,Fender,RG,Electric,Rosewood,Refurbished,Credit Card,Trece,15189.64,2,4,5/22/2024,7/26/2025
+158,Yamaha,Les Paul,Bass,Alder,Used,PayPal,Trece,52049.39,9,2,4/15/2026,10/31/2025
+159,Yamaha,Stratocaster,Acoustic,Mahogany,Refurbished,PayPal,Imus,6739.48,5,4,9/4/2024,12/12/2024
+160,Ibanez,Stratocaster,Electric,Alder,Used,PayPal,Tanza,40091.73,3,4,8/13/2025,3/1/2025
+161,Yamaha,Les Paul,Acoustic,Alder,Refurbished,Credit Card,Trece,99219.71,9,3,2/18/2025,1/27/2024
+162,Yamaha,Flaying V,Electric,Alder,Used,Credit Card,Dasma,64768.18,9,3,1/10/2025,6/12/2025
+163,Gibson,RG,Electric,Rosewood,Used,Credit Card,Dasma,37394.76,7,5,12/20/2025,3/23/2024
+164,Ibanez,Stratocaster,Acoustic,Mahogany,New,PayPal,Bacoor,48304.47,8,1,6/19/2024,3/8/2025
+165,Fender,Les Paul,Electric,Maple,Refurbished,Credit Card,Dasma,8970.88,3,4,4/16/2025,7/29/2024
+166,PRS,RG,Electric,Rosewood,Refurbished,PayPal,Trece,44625.22,8,1,3/24/2026,3/20/2024
+167,Fender,RG,Electric,Maple,New,PayPal,Trece,43223.45,9,4,4/14/2025,7/31/2025
+168,Ibanez,Les Paul,Acoustic,Alder,Refurbished,PayPal,Tanza,37548.95,9,5,2/25/2025,10/6/2024
+169,Fender,Stratocaster,Electric,Alder,New,Credit Card,Tanza,8479.34,2,2,9/6/2025,5/18/2024
+170,Yamaha,RG,Acoustic,Mahogany,Refurbished,PayPal,Bacoor,76295.82,1,2,6/14/2025,4/6/2026
+171,Gibson,RG,Acoustic,Mahogany,Used,PayPal,Tanza,63894.43,9,5,4/22/2026,8/30/2025
+172,Gibson,RG,Bass,Rosewood,New,PayPal,Imus,14544.85,4,1,8/23/2025,12/22/2025
+173,Yamaha,Flaying V,Acoustic,Alder,Used,PayPal,Dasma,20427.82,2,2,2/9/2024,7/7/2025
+174,Gibson,Les Paul,Bass,Rosewood,Refurbished,Cash,Bacoor,91888.68,10,4,4/15/2025,6/11/2025
+175,Ibanez,Les Paul,Bass,Alder,Used,Credit Card,Dasma,46516.33,2,5,3/26/2026,1/25/2026
+176,Fender,Stratocaster,Electric,Rosewood,Used,Cash,Trece,10616.86,4,5,12/23/2025,1/26/2025
+177,Gibson,Les Paul,Acoustic,Maple,New,Credit Card,Tanza,73245.57,9,5,1/18/2026,1/5/2024
+178,Gibson,RG,Acoustic,Rosewood,Refurbished,Credit Card,Dasma,77547.05,2,5,9/12/2025,3/6/2026
+179,Yamaha,Stratocaster,Acoustic,Maple,Used,PayPal,Imus,85931.08,1,4,2/1/2026,3/6/2026
+180,PRS,Flaying V,Acoustic,Rosewood,Refurbished,PayPal,Trece,84140.51,9,5,4/12/2024,11/30/2024
+181,Fender,Flaying V,Electric,Maple,New,Credit Card,Imus,45326.54,1,4,3/28/2026,10/19/2025
+182,Gibson,RG,Bass,Mahogany,New,PayPal,Imus,59591.87,3,4,12/26/2024,1/6/2025
+183,Gibson,Les Paul,Acoustic,Alder,Used,Credit Card,Tanza,27030.32,5,5,4/2/2024,7/9/2025
+184,Yamaha,RG,Acoustic,Rosewood,Used,Credit Card,Trece,20116.59,10,2,10/18/2024,12/9/2024
+185,Ibanez,RG,Bass,Rosewood,New,Credit Card,Imus,72925.32,10,3,9/4/2025,2/20/2025
+186,Fender,Flaying V,Electric,Rosewood,New,Cash,Imus,61085.98,5,4,5/30/2025,7/24/2024
+187,PRS,Flaying V,Bass,Rosewood,Refurbished,Credit Card,Imus,43772.24,1,2,6/12/2024,5/31/2024
+188,Gibson,Flaying V,Bass,Maple,Used,Credit Card,Imus,43017.27,9,4,2/13/2026,4/18/2025
+189,PRS,Les Paul,Bass,Rosewood,Refurbished,Cash,Trece,23033.78,5,2,4/13/2025,5/12/2024
+190,Yamaha,Les Paul,Acoustic,Rosewood,Used,PayPal,Bacoor,92441.06,4,2,11/28/2025,4/18/2025
+191,Yamaha,RG,Electric,Mahogany,Used,Cash,Imus,32277.33,1,3,12/14/2024,3/29/2026
+192,Ibanez,RG,Acoustic,Mahogany,Refurbished,Credit Card,Dasma,70254.19,7,2,1/29/2024,6/12/2024
+193,Fender,Les Paul,Bass,Maple,New,PayPal,Tanza,11035.08,1,3,3/25/2024,7/31/2025
+194,PRS,RG,Acoustic,Maple,Used,Cash,Trece,59507.05,6,1,8/23/2024,10/3/2024
+195,Fender,Stratocaster,Bass,Alder,New,PayPal,Trece,24693.37,8,2,7/11/2024,4/1/2025
+196,Gibson,RG,Bass,Mahogany,Used,PayPal,Dasma,30244.93,9,3,4/23/2024,1/6/2024
+197,Gibson,Les Paul,Acoustic,Mahogany,New,Cash,Imus,97276.36,4,5,9/2/2024,4/5/2025
+198,Yamaha,Les Paul,Bass,Rosewood,Used,Credit Card,Tanza,25843.14,9,2,1/8/2025,4/5/2026
+199,Fender,Les Paul,Electric,Alder,New,Credit Card,Tanza,74331.29,9,2,4/5/2026,2/25/2024
+200,Yamaha,Flaying V,Acoustic,Rosewood,New,Cash,Imus,85679.34,7,3,11/3/2024,9/25/2025
+201,PRS,Flaying V,Bass,Rosewood,Refurbished,PayPal,Trece,28427.97,6,1,10/19/2025,2/17/2025
+202,Yamaha,RG,Acoustic,Alder,Refurbished,PayPal,Imus,37035.99,7,4,12/15/2024,6/3/2024
+203,Gibson,Stratocaster,Acoustic,Rosewood,New,Credit Card,Imus,75868.23,10,4,4/2/2024,4/17/2026
+204,Ibanez,RG,Acoustic,Maple,Used,Credit Card,Bacoor,78003.58,2,3,7/1/2024,9/22/2024
+205,Ibanez,Flaying V,Electric,Rosewood,Used,Credit Card,Tanza,24043.72,10,1,10/16/2025,4/1/2024
+206,Fender,Les Paul,Bass,Maple,Used,Cash,Imus,92721.13,6,4,1/24/2025,7/1/2025
+207,Ibanez,Stratocaster,Electric,Alder,New,Cash,Dasma,78462.11,2,1,7/9/2024,11/7/2025
+208,Gibson,Les Paul,Acoustic,Maple,New,PayPal,Bacoor,10898.65,1,4,9/22/2024,9/12/2024
+209,Yamaha,Les Paul,Bass,Alder,Used,Cash,Trece,72136.86,2,4,2/24/2025,7/11/2025
+210,Gibson,Stratocaster,Acoustic,Mahogany,New,Cash,Tanza,15554.33,2,3,9/12/2025,10/1/2024
+211,PRS,Stratocaster,Electric,Rosewood,Refurbished,Cash,Imus,75115.49,8,1,10/2/2024,11/8/2024
+212,PRS,Les Paul,Electric,Rosewood,New,Cash,Trece,83096.66,4,2,4/23/2025,11/25/2025
+213,Ibanez,Stratocaster,Acoustic,Rosewood,Used,Cash,Bacoor,90281.22,7,1,2/4/2026,11/30/2025
+214,Yamaha,Les Paul,Acoustic,Mahogany,Used,Credit Card,Bacoor,47662.58,6,1,8/23/2024,9/24/2024
+215,Yamaha,Les Paul,Bass,Alder,New,PayPal,Dasma,20960.03,2,3,1/2/2026,8/28/2024
+216,Ibanez,Stratocaster,Electric,Rosewood,Refurbished,Credit Card,Imus,34032.79,4,5,6/23/2024,2/23/2024
+217,Fender,RG,Acoustic,Mahogany,Used,Cash,Bacoor,19808.13,9,1,2/11/2025,12/3/2025
+218,Fender,Flaying V,Bass,Mahogany,Refurbished,Cash,Bacoor,60267.19,1,5,12/26/2024,9/12/2024
+219,Ibanez,RG,Electric,Maple,New,Credit Card,Dasma,89643.2,1,4,12/13/2025,9/24/2024
+220,PRS,RG,Acoustic,Mahogany,Refurbished,Credit Card,Bacoor,35917.54,5,3,3/26/2026,1/23/2025
+221,PRS,Flaying V,Acoustic,Alder,New,PayPal,Tanza,28606.63,6,3,3/1/2024,5/17/2024
+222,Fender,Stratocaster,Bass,Mahogany,New,Cash,Tanza,61119.24,8,1,3/22/2024,8/14/2024
+223,Yamaha,RG,Electric,Mahogany,Refurbished,PayPal,Dasma,86669.36,4,3,5/26/2024,1/30/2024
+224,Yamaha,Flaying V,Bass,Maple,Used,Cash,Bacoor,7772.35,7,5,3/6/2024,6/29/2024
+225,Yamaha,RG,Electric,Rosewood,New,Cash,Bacoor,74556.98,3,5,12/7/2025,8/9/2025
+226,Yamaha,Stratocaster,Electric,Alder,Used,Credit Card,Trece,89520.83,5,2,5/1/2026,10/19/2024
+227,Gibson,Flaying V,Bass,Mahogany,Refurbished,PayPal,Trece,68351.82,8,5,3/25/2026,12/30/2024
+228,Gibson,Les Paul,Acoustic,Mahogany,New,Cash,Tanza,33588.02,2,1,11/5/2024,3/10/2024
+229,Yamaha,RG,Bass,Mahogany,Refurbished,Credit Card,Imus,36794.14,5,2,4/29/2026,3/27/2025
+230,Gibson,Flaying V,Electric,Mahogany,Refurbished,PayPal,Dasma,86595.7,5,3,2/12/2025,4/27/2026
+231,Gibson,RG,Electric,Maple,New,Credit Card,Dasma,6846.15,4,3,4/30/2025,4/1/2026
+232,Gibson,RG,Electric,Mahogany,Refurbished,Cash,Dasma,60445.41,5,4,4/18/2025,2/11/2025
+233,Yamaha,Les Paul,Electric,Maple,New,Credit Card,Imus,7851.73,3,3,6/4/2024,2/18/2026
+234,PRS,RG,Acoustic,Rosewood,New,Cash,Bacoor,98717.38,1,5,1/21/2024,11/12/2024
+235,Fender,Flaying V,Bass,Alder,New,Cash,Bacoor,69925.28,5,4,12/18/2025,1/13/2024
+236,Ibanez,Les Paul,Electric,Maple,Refurbished,Cash,Trece,67709.83,3,1,12/15/2025,1/3/2025
+237,PRS,Les Paul,Acoustic,Alder,New,PayPal,Trece,5224.67,6,5,1/1/2025,1/13/2025
+238,Gibson,Flaying V,Acoustic,Rosewood,New,PayPal,Dasma,77963.13,3,5,3/19/2025,3/22/2025
+239,Gibson,RG,Acoustic,Maple,Refurbished,PayPal,Imus,50808.8,6,1,5/15/2024,3/30/2026
+240,Ibanez,Stratocaster,Electric,Rosewood,Used,Cash,Imus,48873.45,2,1,9/22/2024,1/18/2026
+241,Fender,Les Paul,Bass,Maple,Refurbished,Cash,Bacoor,61004.97,8,2,2/24/2026,11/19/2024
+242,Ibanez,Flaying V,Electric,Alder,Used,Cash,Trece,90373.51,6,4,6/11/2025,5/16/2025
+243,Fender,RG,Bass,Rosewood,Refurbished,PayPal,Imus,89143.65,10,4,1/28/2025,11/18/2024
+244,PRS,Flaying V,Bass,Rosewood,New,PayPal,Imus,87166.22,8,4,10/15/2025,11/13/2025
+245,Ibanez,Les Paul,Acoustic,Alder,Refurbished,Credit Card,Dasma,97794.2,9,4,1/31/2024,3/30/2025
+246,Gibson,Les Paul,Acoustic,Mahogany,Used,Cash,Imus,33109.2,3,5,10/28/2025,2/4/2025
+247,Gibson,RG,Bass,Mahogany,Used,Cash,Bacoor,48529.87,8,2,3/11/2026,4/16/2026
+248,PRS,Stratocaster,Electric,Mahogany,Used,Credit Card,Dasma,47970.22,7,1,4/28/2024,12/3/2025
+249,Ibanez,RG,Acoustic,Mahogany,New,PayPal,Bacoor,74855.89,1,5,1/22/2024,2/17/2025
+250,PRS,RG,Bass,Mahogany,Used,Credit Card,Tanza,10217.83,6,1,9/14/2024,1/16/2026
+251,PRS,Flaying V,Bass,Alder,Refurbished,PayPal,Tanza,5575.19,9,2,4/25/2025,12/4/2024
+252,PRS,Stratocaster,Bass,Mahogany,Used,Cash,Imus,45125.29,1,4,8/8/2025,9/21/2024
+253,Ibanez,Flaying V,Acoustic,Rosewood,Used,PayPal,Dasma,17562.79,9,3,1/20/2025,7/10/2024
+254,Yamaha,Les Paul,Bass,Alder,Used,PayPal,Bacoor,77047.36,2,1,11/8/2025,8/3/2025
+255,Yamaha,Stratocaster,Electric,Rosewood,Used,Credit Card,Tanza,29480.59,4,3,12/6/2024,9/12/2024
+256,Fender,Stratocaster,Bass,Alder,Refurbished,PayPal,Dasma,86530.92,4,5,8/8/2025,10/23/2025
+257,Ibanez,RG,Bass,Alder,Refurbished,Cash,Bacoor,94854.63,7,3,3/22/2024,6/19/2025
+258,Gibson,Stratocaster,Electric,Mahogany,New,Cash,Imus,28902.13,3,5,4/25/2024,3/4/2024
+259,Yamaha,Flaying V,Bass,Alder,New,PayPal,Imus,72304.05,1,5,4/11/2025,4/8/2026
+260,PRS,Stratocaster,Electric,Alder,New,Credit Card,Tanza,75162.59,8,1,9/8/2024,4/4/2025
+261,PRS,Stratocaster,Acoustic,Alder,Used,PayPal,Dasma,95945.68,7,3,3/27/2024,8/9/2025
+262,Gibson,RG,Electric,Rosewood,Used,PayPal,Tanza,73694.82,10,5,3/2/2026,3/2/2024
+263,PRS,Flaying V,Bass,Maple,Used,PayPal,Imus,30431.61,9,2,8/5/2024,4/8/2026
+264,Fender,Les Paul,Acoustic,Mahogany,Refurbished,Cash,Tanza,12756.01,9,5,7/27/2025,1/11/2025
+265,Fender,RG,Bass,Rosewood,Used,Cash,Trece,31927.13,5,3,6/28/2025,10/11/2024
+266,PRS,RG,Acoustic,Mahogany,New,Credit Card,Dasma,95556.54,6,2,3/4/2026,11/22/2025
+267,Yamaha,Les Paul,Bass,Alder,New,Cash,Imus,51406.99,5,2,9/5/2025,5/3/2025
+268,Yamaha,Flaying V,Electric,Rosewood,Refurbished,Cash,Tanza,88545.64,8,4,3/9/2024,8/7/2025
+269,Yamaha,Les Paul,Acoustic,Alder,Used,Cash,Tanza,26433.47,2,4,4/28/2026,3/8/2026
+270,Fender,Flaying V,Acoustic,Rosewood,New,PayPal,Dasma,36961.5,2,3,8/24/2025,5/20/2024
+271,Ibanez,Stratocaster,Acoustic,Alder,New,PayPal,Bacoor,42693.03,6,4,8/14/2025,8/2/2024
+272,Fender,Stratocaster,Acoustic,Mahogany,Refurbished,Cash,Dasma,39439.51,6,1,9/8/2025,9/8/2024
+273,PRS,Les Paul,Bass,Rosewood,Used,PayPal,Trece,39275.14,6,3,7/8/2024,9/24/2025
+274,Gibson,RG,Electric,Maple,Refurbished,Credit Card,Tanza,83268.27,3,3,1/11/2025,12/29/2024
+275,Fender,RG,Acoustic,Maple,New,Credit Card,Bacoor,12065.7,7,2,3/26/2025,5/3/2026
+276,Yamaha,Flaying V,Bass,Alder,Used,Credit Card,Bacoor,25151.08,9,5,2/3/2024,2/1/2025
+277,Yamaha,Flaying V,Acoustic,Alder,New,Cash,Dasma,43971.85,1,2,10/21/2025,5/4/2024
+278,PRS,Flaying V,Acoustic,Alder,New,Credit Card,Bacoor,68083.98,1,5,3/8/2025,8/15/2024
+279,PRS,Flaying V,Bass,Alder,Used,Credit Card,Imus,69229.88,4,3,9/22/2024,10/22/2025
+280,Ibanez,Les Paul,Bass,Mahogany,Used,Cash,Bacoor,27616.68,7,3,2/10/2024,6/12/2025
+281,Gibson,Les Paul,Bass,Alder,Refurbished,PayPal,Tanza,57333.89,8,5,6/4/2025,4/8/2026
+282,Yamaha,RG,Electric,Rosewood,Refurbished,PayPal,Trece,11414.8,10,2,2/7/2026,3/17/2025
+283,Yamaha,RG,Acoustic,Alder,New,Credit Card,Tanza,60900.67,6,4,4/3/2024,3/3/2025
+284,Yamaha,Stratocaster,Acoustic,Rosewood,Refurbished,PayPal,Trece,73752.05,1,5,1/5/2024,6/30/2024
+285,Ibanez,Stratocaster,Electric,Mahogany,Used,PayPal,Bacoor,26750.2,5,1,4/15/2025,8/15/2024
+286,Ibanez,RG,Bass,Mahogany,New,PayPal,Bacoor,50766.33,5,5,9/1/2025,9/3/2024
+287,Yamaha,Stratocaster,Acoustic,Alder,Refurbished,Cash,Dasma,22190.13,1,1,8/22/2024,10/30/2024
+288,Yamaha,Les Paul,Electric,Rosewood,Refurbished,PayPal,Imus,16169.06,3,1,4/13/2024,10/20/2025
+289,Yamaha,Flaying V,Bass,Alder,Refurbished,Cash,Dasma,59017.59,4,1,8/20/2024,2/2/2026
+290,Ibanez,Les Paul,Acoustic,Alder,Used,Credit Card,Tanza,46448.51,6,4,5/7/2024,7/7/2025
+291,Gibson,RG,Bass,Maple,Refurbished,Credit Card,Dasma,20638.22,3,4,1/22/2024,1/6/2026
+292,Ibanez,Flaying V,Electric,Mahogany,New,PayPal,Tanza,30958.51,5,5,3/26/2025,5/27/2024
+293,PRS,Stratocaster,Electric,Mahogany,Used,PayPal,Imus,94039.95,8,1,12/1/2025,11/2/2024
+294,Gibson,Flaying V,Bass,Rosewood,Refurbished,Credit Card,Tanza,96768.74,8,1,5/28/2025,4/4/2024
+295,Yamaha,Stratocaster,Acoustic,Maple,New,PayPal,Tanza,12209.81,8,5,2/4/2025,7/16/2024
+296,PRS,Les Paul,Bass,Maple,New,Cash,Dasma,36148.94,5,3,1/19/2026,4/1/2024
+297,PRS,Stratocaster,Acoustic,Rosewood,New,Credit Card,Tanza,19883.89,5,4,12/16/2024,4/29/2024
+298,Ibanez,Flaying V,Acoustic,Maple,New,Credit Card,Trece,13616.91,5,4,2/14/2024,7/29/2025
+299,Fender,RG,Bass,Maple,New,PayPal,Dasma,74525.99,9,2,9/11/2025,1/11/2024
+300,Ibanez,RG,Electric,Maple,New,PayPal,Tanza,76997.22,6,2,10/16/2025,2/1/2025
+301,PRS,Stratocaster,Bass,Alder,New,Credit Card,Trece,85361.1,8,4,6/26/2024,12/31/2025
+302,Fender,RG,Electric,Alder,Refurbished,Cash,Tanza,15274.72,10,1,10/4/2025,3/30/2024
+303,Ibanez,Stratocaster,Electric,Mahogany,New,Credit Card,Imus,96388.79,10,3,9/5/2024,11/3/2024
+304,Yamaha,Les Paul,Electric,Alder,Used,Credit Card,Bacoor,17827.72,8,2,5/30/2025,3/31/2026
+305,Yamaha,Flaying V,Electric,Rosewood,Used,Credit Card,Imus,92879.71,7,4,10/22/2025,6/11/2024
+306,PRS,Stratocaster,Bass,Rosewood,Refurbished,PayPal,Dasma,57463.96,9,3,8/16/2025,8/1/2025
+307,Fender,Stratocaster,Acoustic,Rosewood,Used,Cash,Dasma,83805.56,4,3,3/12/2025,7/25/2025
+308,Fender,Les Paul,Acoustic,Mahogany,Refurbished,Credit Card,Tanza,95083.5,6,4,1/21/2026,1/13/2025
+309,Gibson,Les Paul,Acoustic,Mahogany,Used,PayPal,Tanza,96070.69,10,2,6/13/2025,5/19/2025
+310,Yamaha,Stratocaster,Electric,Rosewood,Used,Credit Card,Imus,33650.94,2,5,1/31/2026,11/17/2025
+311,PRS,RG,Acoustic,Maple,Refurbished,Credit Card,Bacoor,90227.07,5,4,1/22/2026,6/15/2024
+312,Fender,Flaying V,Acoustic,Mahogany,Used,Cash,Dasma,70764.03,8,4,1/22/2024,8/4/2025
+313,Gibson,Les Paul,Bass,Rosewood,Refurbished,PayPal,Tanza,76888.12,5,3,12/5/2024,4/23/2026
+314,Yamaha,Les Paul,Bass,Rosewood,Used,Credit Card,Tanza,7141.65,4,1,11/24/2025,7/23/2025
+315,Ibanez,RG,Bass,Alder,Used,PayPal,Bacoor,59642.21,8,1,3/1/2026,7/11/2025
+316,Ibanez,RG,Acoustic,Maple,New,PayPal,Dasma,52021.66,1,4,11/17/2024,2/10/2025
+317,Yamaha,Les Paul,Bass,Rosewood,New,Credit Card,Imus,48620.79,7,2,9/26/2025,7/26/2024
+318,Yamaha,Flaying V,Acoustic,Alder,Refurbished,Cash,Bacoor,27498.75,3,4,10/31/2024,6/14/2024
+319,Fender,Flaying V,Electric,Rosewood,New,Cash,Trece,67098.49,6,2,1/28/2024,4/26/2024
+320,Gibson,Flaying V,Acoustic,Mahogany,Refurbished,Cash,Trece,43628.77,5,4,12/14/2025,9/19/2024
+321,PRS,Flaying V,Bass,Alder,Used,Cash,Imus,56453.08,7,5,6/29/2025,12/11/2025
+322,PRS,RG,Acoustic,Mahogany,New,PayPal,Dasma,54328.06,6,3,7/30/2025,2/9/2024
+323,Ibanez,RG,Bass,Maple,New,Credit Card,Dasma,64134.89,7,4,4/27/2026,10/7/2025
+324,Gibson,RG,Bass,Mahogany,Used,Cash,Tanza,22517.05,4,1,6/11/2024,1/11/2024
+325,Ibanez,Les Paul,Bass,Mahogany,New,Cash,Bacoor,77358.16,10,5,7/29/2024,6/12/2025
+326,Ibanez,Les Paul,Acoustic,Mahogany,Used,PayPal,Trece,91053.27,3,2,10/3/2025,1/19/2024
+327,Fender,RG,Electric,Alder,New,Credit Card,Dasma,76079.52,7,1,5/18/2024,2/4/2025
+328,Gibson,Les Paul,Acoustic,Maple,Used,PayPal,Dasma,55187.32,7,3,1/25/2024,9/29/2025
+329,Gibson,Stratocaster,Electric,Maple,Used,Cash,Tanza,70890.85,2,4,4/9/2025,3/31/2025
+330,Fender,Stratocaster,Acoustic,Mahogany,Refurbished,Cash,Trece,58839.53,4,3,5/5/2025,1/23/2026
+331,Fender,Les Paul,Electric,Mahogany,Used,Credit Card,Tanza,17412.88,6,3,2/28/2024,7/12/2025
+332,Yamaha,RG,Acoustic,Alder,Used,PayPal,Imus,29484.31,5,4,1/8/2025,7/10/2024
+333,Yamaha,Flaying V,Electric,Rosewood,Refurbished,Credit Card,Trece,9985.42,7,1,1/4/2025,2/8/2025
+334,Gibson,Stratocaster,Electric,Mahogany,Refurbished,Cash,Tanza,36206.96,9,4,4/28/2026,4/30/2025
+335,Gibson,Flaying V,Bass,Mahogany,New,PayPal,Bacoor,55251.99,2,1,4/21/2024,2/5/2026
+336,PRS,RG,Electric,Rosewood,New,Cash,Dasma,93598.18,2,4,4/28/2025,10/11/2024
+337,Fender,RG,Acoustic,Rosewood,New,PayPal,Tanza,19750.43,6,5,3/3/2025,11/7/2025
+338,PRS,RG,Acoustic,Rosewood,Refurbished,Cash,Trece,70256.97,6,3,6/1/2025,1/15/2025
+339,Yamaha,Les Paul,Electric,Mahogany,Used,Credit Card,Dasma,68360.29,4,4,3/19/2026,1/31/2024
+340,Gibson,RG,Electric,Rosewood,New,Credit Card,Bacoor,37554.84,5,5,10/28/2025,9/3/2024
+341,Fender,Flaying V,Acoustic,Mahogany,Refurbished,Credit Card,Bacoor,76333.73,1,5,8/9/2025,7/6/2024
+342,Ibanez,RG,Bass,Maple,New,Credit Card,Bacoor,70808.88,4,3,2/22/2026,11/22/2025
+343,Fender,Flaying V,Acoustic,Rosewood,Used,Credit Card,Imus,20192.8,5,2,10/21/2024,3/15/2025
+344,Ibanez,Stratocaster,Electric,Rosewood,New,Credit Card,Trece,60644.49,9,5,3/9/2025,10/25/2025
+345,Gibson,RG,Acoustic,Alder,Refurbished,Cash,Dasma,83645.72,9,1,3/23/2026,8/14/2024
+346,Yamaha,Les Paul,Acoustic,Alder,Refurbished,Cash,Dasma,57464.16,5,3,3/9/2026,7/25/2025
+347,Yamaha,Stratocaster,Acoustic,Maple,Used,PayPal,Bacoor,78813.29,4,5,5/7/2026,12/8/2024
+348,Yamaha,Stratocaster,Electric,Maple,Used,Credit Card,Dasma,15621.5,6,3,8/24/2024,11/30/2024
+349,PRS,Les Paul,Electric,Rosewood,Refurbished,Cash,Imus,26145.98,7,3,4/23/2025,5/7/2024
+350,PRS,RG,Electric,Rosewood,New,Credit Card,Bacoor,86267.51,5,1,5/10/2025,9/2/2024
+351,PRS,Stratocaster,Acoustic,Maple,Refurbished,Credit Card,Tanza,46037.23,5,5,4/27/2025,3/16/2025
+352,PRS,Flaying V,Acoustic,Alder,Refurbished,Credit Card,Bacoor,17584.21,10,4,6/29/2025,7/21/2024
+353,Gibson,RG,Bass,Alder,Refurbished,Credit Card,Trece,17933.67,5,3,2/28/2024,5/19/2024
+354,Fender,Stratocaster,Acoustic,Maple,Refurbished,Credit Card,Trece,95871.13,10,5,2/9/2024,2/14/2026
+355,Gibson,Stratocaster,Acoustic,Alder,Used,Cash,Trece,62061.02,5,1,9/17/2024,7/16/2024
+356,Fender,Les Paul,Acoustic,Maple,Used,PayPal,Imus,19680.57,4,3,1/20/2025,2/25/2026
+357,PRS,RG,Acoustic,Maple,Used,Credit Card,Tanza,6315.39,6,2,8/23/2025,11/17/2024
+358,Ibanez,Les Paul,Bass,Mahogany,Refurbished,Cash,Bacoor,91471.35,8,4,2/14/2026,3/27/2026
+359,PRS,Flaying V,Electric,Mahogany,Refurbished,Cash,Tanza,16387.59,10,2,9/22/2025,4/17/2025
+360,Gibson,Les Paul,Bass,Mahogany,Refurbished,Cash,Tanza,83098.72,5,4,2/5/2025,6/29/2025
+361,Ibanez,Flaying V,Acoustic,Alder,Refurbished,Cash,Bacoor,31971.56,9,2,9/30/2025,3/27/2025
+362,Fender,Les Paul,Electric,Mahogany,Refurbished,Credit Card,Dasma,82097.41,4,5,2/8/2026,7/6/2025
+363,Yamaha,Flaying V,Electric,Alder,New,Cash,Tanza,30567.84,1,1,6/17/2024,7/20/2024
+364,Gibson,Flaying V,Bass,Maple,Refurbished,PayPal,Imus,55074.71,2,5,5/18/2025,4/27/2026
+365,Fender,Flaying V,Electric,Maple,Used,Cash,Bacoor,73119.82,2,2,4/23/2024,8/19/2024
+366,Yamaha,Les Paul,Bass,Alder,New,Cash,Dasma,26763.46,7,1,8/21/2025,9/15/2025
+367,PRS,Flaying V,Acoustic,Rosewood,Used,PayPal,Imus,19251.19,9,2,7/27/2025,10/7/2024
+368,Yamaha,Stratocaster,Acoustic,Alder,New,PayPal,Bacoor,50418.69,9,4,8/11/2024,3/8/2025
+369,Yamaha,Stratocaster,Electric,Alder,Refurbished,Cash,Bacoor,72318.63,8,5,5/6/2025,11/19/2024
+370,Yamaha,Les Paul,Acoustic,Alder,Used,PayPal,Trece,9741.91,6,1,10/10/2025,3/28/2026
+371,Gibson,Stratocaster,Electric,Rosewood,New,Cash,Dasma,17479.94,10,4,2/7/2025,2/14/2026
+372,Fender,RG,Bass,Rosewood,Refurbished,PayPal,Bacoor,72867.27,5,4,9/3/2024,12/8/2024
+373,Yamaha,Stratocaster,Electric,Maple,New,PayPal,Tanza,91995.56,6,1,7/10/2025,10/14/2024
+374,Gibson,Les Paul,Electric,Rosewood,New,PayPal,Dasma,77944.18,3,5,4/29/2024,9/13/2025
+375,Fender,RG,Bass,Rosewood,New,PayPal,Trece,82044.37,1,4,3/18/2026,3/18/2026
+376,Fender,Les Paul,Acoustic,Alder,New,Credit Card,Imus,34482.99,8,5,5/20/2025,12/21/2025
+377,PRS,RG,Acoustic,Rosewood,New,Cash,Tanza,14467.69,9,5,10/30/2025,4/25/2026
+378,Ibanez,Les Paul,Electric,Rosewood,Refurbished,PayPal,Bacoor,83879.39,6,3,4/19/2025,11/16/2024
+379,Yamaha,Stratocaster,Bass,Mahogany,Refurbished,Cash,Dasma,21820.84,7,2,4/11/2026,1/28/2024
+380,Fender,RG,Acoustic,Maple,Refurbished,Credit Card,Trece,71944.76,5,3,2/2/2025,3/22/2025
+381,PRS,Flaying V,Electric,Alder,Refurbished,Cash,Trece,24122.46,7,3,5/29/2024,11/21/2024
+382,Fender,Les Paul,Acoustic,Rosewood,Refurbished,PayPal,Tanza,72436.07,3,4,2/7/2026,7/13/2024
+383,Gibson,RG,Electric,Maple,Refurbished,Credit Card,Dasma,69477.62,7,5,6/25/2025,12/16/2024
+384,Gibson,RG,Acoustic,Maple,Refurbished,Credit Card,Imus,77621.14,1,5,7/6/2025,5/6/2024
+385,Yamaha,Les Paul,Electric,Alder,New,Cash,Dasma,23267.27,4,2,1/8/2025,3/15/2025
+386,Yamaha,Stratocaster,Acoustic,Mahogany,Used,PayPal,Tanza,15700.7,5,4,1/11/2026,3/2/2026
+387,Ibanez,RG,Bass,Maple,Refurbished,Credit Card,Dasma,21353.24,1,4,2/2/2025,1/29/2026
+388,Fender,Flaying V,Acoustic,Mahogany,Refurbished,Cash,Tanza,58151.96,10,4,3/6/2024,7/8/2024
+389,Gibson,Stratocaster,Electric,Maple,New,Cash,Dasma,49911.84,6,1,2/25/2024,10/14/2025
+390,Gibson,Flaying V,Acoustic,Maple,New,PayPal,Imus,14535.89,5,5,1/22/2024,4/21/2025
+391,PRS,Les Paul,Acoustic,Rosewood,New,PayPal,Trece,82697.3,2,1,12/26/2025,7/8/2025
+392,Yamaha,Flaying V,Bass,Maple,New,PayPal,Dasma,97868.33,5,4,8/10/2025,7/30/2024
+393,Fender,Flaying V,Electric,Rosewood,New,PayPal,Bacoor,9253.06,2,3,6/10/2024,10/14/2025
+394,Gibson,Flaying V,Electric,Mahogany,New,Cash,Dasma,67887.93,1,2,5/2/2026,5/30/2024
+395,Gibson,Les Paul,Electric,Alder,Used,Credit Card,Bacoor,15146.86,8,3,12/7/2024,12/23/2024
+396,Yamaha,Stratocaster,Bass,Rosewood,New,Credit Card,Dasma,74208.94,4,1,5/4/2024,11/9/2024
+397,Gibson,RG,Bass,Alder,New,PayPal,Dasma,23954.3,2,1,8/31/2025,6/23/2025
+398,Ibanez,Stratocaster,Acoustic,Alder,New,Cash,Tanza,63243.21,8,4,8/18/2025,5/4/2026
+399,Gibson,Stratocaster,Bass,Mahogany,Refurbished,PayPal,Trece,79976.97,1,1,1/29/2025,1/16/2024
+400,Ibanez,Stratocaster,Acoustic,Mahogany,Used,Credit Card,Tanza,38049.7,4,5,4/13/2024,3/5/2024
+401,Yamaha,Stratocaster,Acoustic,Rosewood,Refurbished,Credit Card,Dasma,91870.83,2,2,2/19/2026,11/20/2024
+402,PRS,Flaying V,Electric,Rosewood,New,Credit Card,Imus,32632.47,3,3,3/14/2026,4/26/2026
+403,Fender,Stratocaster,Electric,Alder,Refurbished,Cash,Trece,18730.76,7,1,4/19/2025,2/22/2025
+404,PRS,Les Paul,Bass,Maple,New,Cash,Bacoor,12849.02,7,4,4/16/2025,3/11/2025
+405,Fender,Stratocaster,Acoustic,Maple,Used,Credit Card,Trece,77672.25,7,5,7/17/2024,3/5/2025
+406,Fender,Flaying V,Bass,Alder,New,Cash,Dasma,70197.06,9,1,5/14/2024,12/22/2025
+407,Ibanez,Stratocaster,Acoustic,Mahogany,New,Cash,Imus,47455.79,8,1,1/22/2024,2/16/2025
+408,Yamaha,Stratocaster,Acoustic,Maple,Refurbished,Cash,Tanza,40747.87,10,4,6/3/2024,8/9/2024
+409,PRS,RG,Electric,Maple,Refurbished,Credit Card,Trece,41637.86,6,2,10/19/2025,5/28/2025
+410,Fender,Stratocaster,Acoustic,Maple,Refurbished,Credit Card,Tanza,9660.36,4,4,1/30/2024,1/12/2025
+411,Fender,Flaying V,Bass,Rosewood,New,Credit Card,Bacoor,92814.47,1,3,12/31/2024,11/2/2025
+412,Yamaha,Flaying V,Electric,Mahogany,Refurbished,Cash,Bacoor,17251.03,6,1,8/9/2024,12/4/2025
+413,Fender,Flaying V,Electric,Rosewood,New,Cash,Tanza,64822.84,8,2,11/17/2025,3/13/2025
+414,Yamaha,Les Paul,Bass,Mahogany,New,Credit Card,Tanza,46647.39,6,2,1/10/2026,4/13/2026
+415,Gibson,Flaying V,Electric,Mahogany,New,Cash,Imus,59310.36,4,3,2/1/2026,10/8/2025
+416,Fender,RG,Electric,Maple,Refurbished,Credit Card,Trece,57769.71,10,1,1/4/2025,3/23/2025
+417,Yamaha,RG,Acoustic,Alder,New,PayPal,Trece,66222.78,6,4,9/27/2025,2/24/2026
+418,Fender,Flaying V,Electric,Mahogany,New,PayPal,Dasma,13167.31,7,4,6/9/2025,5/15/2024
+419,Ibanez,RG,Acoustic,Mahogany,Used,Cash,Dasma,25841.28,2,2,10/20/2025,3/22/2024
+420,Ibanez,Flaying V,Acoustic,Rosewood,Refurbished,PayPal,Trece,85107.78,9,5,11/2/2025,10/1/2025
+421,Ibanez,RG,Electric,Rosewood,Refurbished,Cash,Trece,48846.46,5,5,2/1/2025,4/19/2024
+422,Ibanez,Les Paul,Electric,Mahogany,Refurbished,PayPal,Tanza,72514.87,2,5,1/20/2025,10/9/2024
+423,Gibson,Stratocaster,Bass,Mahogany,New,PayPal,Imus,44811.69,1,3,11/29/2024,1/15/2024
+424,Ibanez,Les Paul,Bass,Mahogany,Refurbished,PayPal,Imus,10212.07,4,2,11/16/2025,1/24/2024
+425,Ibanez,Les Paul,Acoustic,Alder,Refurbished,PayPal,Trece,94669.44,1,4,1/31/2026,1/4/2024
+426,PRS,Stratocaster,Electric,Alder,New,Credit Card,Imus,79432.39,1,2,1/11/2024,11/1/2024
+427,Ibanez,RG,Bass,Alder,Refurbished,Credit Card,Dasma,79579.45,8,2,3/22/2025,12/9/2024
+428,Ibanez,RG,Acoustic,Mahogany,Used,Cash,Tanza,7575.79,1,5,9/27/2025,7/10/2024
+429,Yamaha,RG,Bass,Rosewood,Used,PayPal,Bacoor,49351.08,9,2,7/2/2024,6/5/2024
+430,Yamaha,RG,Electric,Maple,New,Credit Card,Trece,78809.84,7,4,6/24/2024,2/6/2024
+431,Yamaha,Les Paul,Bass,Rosewood,Used,Cash,Trece,46312.93,6,2,1/6/2025,1/21/2025
+432,PRS,Les Paul,Electric,Maple,New,Credit Card,Tanza,76069.81,2,2,1/27/2025,3/14/2026
+433,Ibanez,RG,Electric,Mahogany,New,PayPal,Imus,52084.04,1,5,3/2/2025,1/2/2024
+434,Gibson,Les Paul,Acoustic,Rosewood,Used,Credit Card,Dasma,65790.98,8,5,8/5/2024,5/23/2024
+435,Ibanez,Flaying V,Bass,Mahogany,Used,Cash,Dasma,44997.08,4,5,7/27/2024,4/14/2026
+436,Fender,Flaying V,Electric,Maple,Used,Credit Card,Tanza,75439.03,10,2,8/24/2025,7/23/2024
+437,Gibson,Flaying V,Bass,Maple,Used,PayPal,Bacoor,89510.05,5,2,9/2/2025,8/4/2024
+438,PRS,Flaying V,Acoustic,Maple,Used,Credit Card,Imus,10855.65,1,4,8/22/2024,4/3/2024
+439,Fender,Les Paul,Electric,Rosewood,New,Cash,Tanza,15988.86,10,2,3/29/2025,9/4/2025
+440,Ibanez,Flaying V,Bass,Rosewood,New,Cash,Imus,89326.49,2,1,9/19/2024,6/7/2025
+441,PRS,RG,Electric,Maple,New,PayPal,Imus,60762.63,2,4,2/25/2024,6/7/2024
+442,Fender,Flaying V,Bass,Mahogany,Refurbished,PayPal,Dasma,93158.84,7,3,5/28/2025,4/28/2024
+443,Yamaha,Les Paul,Electric,Mahogany,Used,Credit Card,Bacoor,9042.7,8,4,6/26/2024,1/26/2026
+444,Gibson,Flaying V,Bass,Rosewood,Refurbished,Credit Card,Imus,22152.49,6,3,4/27/2026,2/9/2025
+445,PRS,Flaying V,Electric,Rosewood,Used,Cash,Tanza,81211.95,5,5,2/12/2024,2/10/2026
+446,PRS,Flaying V,Acoustic,Rosewood,Refurbished,PayPal,Bacoor,66557.54,7,5,2/9/2026,6/3/2024
+447,Gibson,RG,Acoustic,Mahogany,Used,Credit Card,Trece,76365.8,2,1,12/18/2025,5/26/2025
+448,Gibson,Stratocaster,Electric,Maple,Used,PayPal,Tanza,72386.8,1,2,1/7/2024,8/4/2025
+449,Gibson,RG,Acoustic,Maple,Used,Credit Card,Imus,81316.85,2,1,8/4/2024,3/19/2024
+450,Fender,Les Paul,Electric,Alder,Refurbished,PayPal,Bacoor,18760.88,5,4,5/18/2024,4/21/2024
+451,Fender,RG,Electric,Maple,Refurbished,Cash,Bacoor,7949.99,3,5,8/8/2024,4/23/2024
+452,Yamaha,Flaying V,Bass,Mahogany,Used,PayPal,Trece,98856.03,7,1,6/17/2025,3/30/2024
+453,Fender,Flaying V,Electric,Mahogany,New,Cash,Tanza,39337.51,10,3,2/17/2024,1/16/2025
+454,Ibanez,Stratocaster,Acoustic,Mahogany,Used,PayPal,Imus,72535.35,4,4,3/22/2025,9/22/2025
+455,Gibson,Les Paul,Acoustic,Alder,Refurbished,PayPal,Bacoor,92149.07,9,2,8/7/2024,6/14/2024
+456,Ibanez,RG,Bass,Maple,Used,PayPal,Trece,92408.43,8,2,5/31/2025,3/22/2025
+457,Gibson,RG,Electric,Mahogany,New,PayPal,Bacoor,16758.14,2,1,8/18/2025,9/15/2025
+458,PRS,Les Paul,Electric,Mahogany,Used,Cash,Imus,40660.54,8,2,11/17/2024,3/27/2026
+459,Gibson,Stratocaster,Electric,Mahogany,New,PayPal,Bacoor,29283.93,2,3,2/15/2026,2/13/2026
+460,Yamaha,Flaying V,Bass,Alder,New,PayPal,Trece,53571.75,7,4,5/1/2025,4/28/2024
+461,Ibanez,Stratocaster,Acoustic,Maple,Used,Cash,Imus,67733.11,9,5,12/10/2025,10/28/2024
+462,Fender,Flaying V,Bass,Maple,Used,Cash,Dasma,64825.1,7,2,6/7/2025,3/21/2025
+463,Fender,RG,Electric,Maple,Used,PayPal,Trece,94029.27,9,1,4/29/2024,8/21/2025
+464,Ibanez,Flaying V,Acoustic,Alder,Refurbished,Cash,Tanza,98069.87,9,4,10/15/2025,11/24/2025
+465,Ibanez,RG,Acoustic,Alder,Refurbished,Credit Card,Bacoor,49345.96,8,4,3/14/2026,7/22/2025
+466,Fender,Les Paul,Bass,Alder,Refurbished,PayPal,Imus,6811.79,1,1,10/29/2025,1/5/2025
+467,Ibanez,Les Paul,Bass,Mahogany,New,Cash,Imus,73688.35,4,1,12/24/2024,12/19/2025
+468,Gibson,Flaying V,Acoustic,Alder,New,PayPal,Tanza,50450.48,7,5,1/28/2024,1/13/2024
+469,PRS,Flaying V,Bass,Alder,New,PayPal,Trece,99901.64,8,3,5/6/2024,4/2/2026
+470,Fender,RG,Acoustic,Rosewood,Refurbished,Cash,Imus,19291.83,9,5,9/28/2024,2/19/2026
+471,Gibson,Flaying V,Electric,Maple,New,Credit Card,Trece,77965.26,6,5,9/21/2024,11/8/2025
+472,Yamaha,Les Paul,Acoustic,Rosewood,Used,Cash,Bacoor,47814.45,2,4,11/20/2024,10/10/2024
+473,Yamaha,RG,Electric,Alder,Refurbished,PayPal,Bacoor,21759.04,2,1,1/29/2025,11/14/2024
+474,Ibanez,Les Paul,Acoustic,Mahogany,New,Cash,Tanza,11623.02,2,3,1/7/2024,6/23/2025
+475,Gibson,RG,Bass,Rosewood,New,PayPal,Imus,18118.98,5,4,2/10/2024,2/12/2024
+476,PRS,Les Paul,Bass,Alder,Used,PayPal,Trece,18710.96,4,5,10/11/2025,11/8/2024
+477,Fender,Flaying V,Acoustic,Rosewood,Used,Credit Card,Imus,19634.5,7,5,3/7/2026,3/6/2026
+478,Gibson,Stratocaster,Electric,Rosewood,New,PayPal,Bacoor,56270.73,7,2,2/3/2024,4/21/2025
+479,PRS,RG,Bass,Rosewood,Refurbished,Credit Card,Trece,70096.5,10,1,7/24/2024,8/11/2025
+480,Gibson,RG,Acoustic,Maple,New,PayPal,Dasma,36611.95,5,2,4/24/2025,2/29/2024
+481,PRS,Flaying V,Acoustic,Maple,New,PayPal,Bacoor,55769.3,4,4,1/15/2024,5/19/2025
+482,PRS,Stratocaster,Bass,Alder,New,PayPal,Trece,36717.68,6,1,11/16/2024,6/2/2025
+483,Gibson,Flaying V,Electric,Alder,New,Cash,Trece,69494.25,10,3,1/20/2024,12/25/2025
+484,Fender,Stratocaster,Bass,Rosewood,Refurbished,PayPal,Tanza,38258.69,4,3,9/3/2024,3/14/2026
+485,Yamaha,RG,Acoustic,Maple,New,Credit Card,Dasma,20979.62,6,1,10/6/2025,11/19/2024
+486,Fender,RG,Bass,Alder,New,Cash,Tanza,27862.2,6,5,4/6/2024,4/5/2026
+487,Gibson,Flaying V,Electric,Alder,Used,PayPal,Dasma,76237.02,2,3,7/27/2024,4/5/2024
+488,Fender,Flaying V,Bass,Maple,Refurbished,Cash,Imus,73589.53,6,1,7/29/2024,10/8/2025
+489,Ibanez,Stratocaster,Acoustic,Alder,Used,Credit Card,Bacoor,76777.41,3,2,12/12/2024,2/2/2024
+490,Yamaha,Flaying V,Acoustic,Alder,Used,Cash,Tanza,82023.94,9,5,7/4/2025,2/16/2024
+491,PRS,Flaying V,Acoustic,Maple,Refurbished,Cash,Tanza,13209.7,3,4,9/13/2025,7/1/2024
+492,Yamaha,Stratocaster,Electric,Mahogany,Used,Credit Card,Tanza,15906.06,5,3,1/27/2024,2/18/2025
+493,Fender,RG,Acoustic,Rosewood,Used,Credit Card,Tanza,70629.33,6,2,1/6/2024,11/4/2025
+494,Gibson,Les Paul,Acoustic,Rosewood,Refurbished,Credit Card,Bacoor,55971.16,8,5,5/24/2025,8/2/2025
+495,Yamaha,RG,Electric,Mahogany,Refurbished,Credit Card,Imus,66063.58,5,2,9/15/2024,3/29/2024
+496,Ibanez,Les Paul,Bass,Maple,Refurbished,Credit Card,Trece,44956.41,9,2,11/13/2024,3/30/2024
+497,Yamaha,RG,Acoustic,Maple,Used,Cash,Imus,41768.64,6,5,9/21/2024,10/28/2024
+498,Gibson,RG,Electric,Maple,Refurbished,Cash,Dasma,93359.99,6,1,2/18/2024,3/31/2026
+499,Ibanez,Les Paul,Bass,Mahogany,Used,PayPal,Tanza,5568.89,1,4,4/26/2024,6/6/2025
+500,Fender,Stratocaster,Acoustic,Maple,Refurbished,PayPal,Tanza,13841.23,10,1,10/17/2025,3/10/2024
+501,Ibanez,RG,Acoustic,Rosewood,Used,Credit Card,Dasma,7865.21,5,5,1/5/2026,1/18/2025
+502,Yamaha,Les Paul,Bass,Rosewood,Used,PayPal,Bacoor,34377.91,9,1,6/17/2024,1/11/2024
+503,Gibson,Stratocaster,Electric,Alder,New,Cash,Trece,71707.91,9,5,4/3/2025,11/19/2025
+504,Ibanez,Les Paul,Acoustic,Alder,Refurbished,Credit Card,Bacoor,63673.69,5,4,2/5/2024,6/18/2024
+505,Gibson,Les Paul,Electric,Alder,Used,PayPal,Dasma,32538.4,1,5,5/6/2025,5/29/2025
+506,Yamaha,RG,Acoustic,Mahogany,Refurbished,Credit Card,Dasma,67920.05,8,3,9/29/2025,11/29/2025
+507,PRS,Les Paul,Bass,Alder,New,PayPal,Imus,35623.25,7,4,1/12/2026,9/13/2025
+508,Ibanez,Les Paul,Bass,Alder,Used,PayPal,Trece,24676.7,1,5,6/6/2024,8/11/2025
+509,Yamaha,Les Paul,Bass,Alder,Used,Cash,Bacoor,43832.92,3,3,4/6/2026,6/30/2024
+510,Fender,Flaying V,Acoustic,Mahogany,New,Cash,Tanza,16352.5,2,1,2/11/2024,12/1/2025
+511,PRS,RG,Electric,Mahogany,Refurbished,Credit Card,Bacoor,93002.47,3,4,1/5/2024,8/1/2025
+512,Fender,RG,Acoustic,Mahogany,Used,Cash,Imus,59002.29,9,4,4/26/2024,4/21/2024
+513,Fender,Les Paul,Electric,Alder,Used,PayPal,Imus,83971.23,6,5,10/8/2025,4/12/2024
+514,Yamaha,Stratocaster,Acoustic,Alder,Used,Cash,Imus,28663.85,9,2,10/25/2024,6/28/2024
+515,Fender,Flaying V,Bass,Alder,Refurbished,Cash,Trece,61062.67,10,2,8/11/2025,3/27/2024
+516,Fender,Stratocaster,Acoustic,Alder,Used,PayPal,Dasma,59022.43,10,5,4/11/2025,5/12/2024
+517,Yamaha,Les Paul,Acoustic,Maple,Refurbished,PayPal,Imus,34355.18,8,3,8/19/2024,1/28/2025
+518,Fender,Les Paul,Acoustic,Rosewood,Used,PayPal,Dasma,39834.33,10,1,9/13/2024,6/3/2025
+519,Yamaha,RG,Electric,Alder,Refurbished,Cash,Tanza,59591.9,2,5,10/9/2024,3/7/2025
+520,PRS,RG,Bass,Maple,New,Credit Card,Bacoor,41972.87,8,5,5/30/2025,8/21/2024
+521,Fender,RG,Electric,Maple,New,Cash,Trece,37542.26,1,1,6/29/2025,11/25/2025
+522,Yamaha,Les Paul,Electric,Mahogany,New,Cash,Tanza,85152.57,1,5,2/10/2024,2/8/2024
+523,Ibanez,RG,Bass,Alder,Used,Credit Card,Bacoor,6814.7,9,5,1/26/2024,3/14/2026
+524,Yamaha,Stratocaster,Electric,Maple,New,Cash,Bacoor,72063.32,1,5,1/9/2026,3/7/2026
+525,Ibanez,Flaying V,Acoustic,Rosewood,New,Cash,Bacoor,87734.73,1,3,7/2/2025,6/2/2024
+526,Gibson,RG,Bass,Mahogany,Used,Cash,Imus,27292.52,6,4,2/18/2024,10/14/2024
+527,PRS,Stratocaster,Bass,Maple,New,Cash,Imus,71415.55,4,5,8/15/2025,1/29/2025
+528,Yamaha,RG,Electric,Rosewood,Used,Credit Card,Trece,51294.29,8,3,9/22/2024,11/8/2024
+529,PRS,RG,Acoustic,Alder,Refurbished,PayPal,Dasma,95775.02,10,4,11/3/2024,9/25/2024
+530,Gibson,Les Paul,Acoustic,Alder,Refurbished,PayPal,Imus,13087.93,8,4,12/25/2024,11/16/2024
+531,PRS,Stratocaster,Acoustic,Rosewood,New,Cash,Trece,31401.91,3,5,10/3/2024,3/16/2026
+532,Fender,Flaying V,Bass,Alder,Refurbished,Cash,Tanza,99436.03,1,3,5/2/2024,6/7/2025
+533,Ibanez,Les Paul,Acoustic,Mahogany,New,Cash,Tanza,72390.28,7,2,12/28/2024,2/12/2025
+534,PRS,RG,Electric,Mahogany,New,Credit Card,Dasma,58221.33,3,5,6/25/2025,4/18/2025
+535,Fender,Flaying V,Electric,Alder,New,Cash,Trece,74453.02,3,5,7/28/2025,2/17/2025
+536,PRS,Stratocaster,Acoustic,Maple,Refurbished,Cash,Dasma,69128.75,8,5,7/11/2024,6/20/2025
+537,PRS,Les Paul,Bass,Maple,New,PayPal,Bacoor,54847.24,3,1,7/23/2024,1/21/2025
+538,Yamaha,Stratocaster,Bass,Alder,Used,Cash,Imus,53085.72,3,2,7/29/2025,2/9/2024
+539,Yamaha,RG,Bass,Mahogany,New,Cash,Imus,68730.99,9,3,7/25/2025,6/11/2025
+540,Yamaha,RG,Bass,Rosewood,New,PayPal,Dasma,30382.22,2,4,12/3/2024,10/24/2024
+541,PRS,Flaying V,Electric,Mahogany,Used,PayPal,Dasma,82669.53,6,1,9/2/2024,6/16/2025
+542,Ibanez,Flaying V,Bass,Alder,Used,Cash,Dasma,98213.22,5,5,7/23/2025,9/5/2024
+543,Fender,RG,Electric,Maple,Refurbished,Credit Card,Dasma,64287.86,3,2,3/2/2026,4/28/2024
+544,Gibson,Les Paul,Acoustic,Maple,New,Credit Card,Trece,75462.56,1,5,7/27/2025,4/8/2024
+545,Ibanez,RG,Bass,Alder,New,Credit Card,Tanza,94189.64,4,5,4/17/2026,3/28/2024
+546,PRS,RG,Electric,Alder,Used,PayPal,Dasma,17561.59,7,1,9/16/2025,4/7/2026
+547,Fender,Stratocaster,Bass,Rosewood,Refurbished,Cash,Imus,40702.29,1,2,1/18/2025,7/23/2024
+548,Gibson,Flaying V,Acoustic,Alder,Refurbished,Credit Card,Trece,28461.38,3,1,4/16/2025,8/5/2024
+549,Fender,Les Paul,Electric,Maple,New,Cash,Trece,20676.48,3,4,7/29/2025,11/27/2025
+550,PRS,Stratocaster,Electric,Mahogany,Used,Cash,Trece,14840.0,1,4,1/7/2024,12/12/2025
+551,PRS,Stratocaster,Electric,Maple,Used,PayPal,Dasma,35125.48,2,4,1/8/2025,7/30/2024
+552,Fender,Flaying V,Electric,Mahogany,Refurbished,Cash,Trece,18083.24,3,2,4/10/2025,2/23/2025
+553,Ibanez,RG,Bass,Rosewood,Refurbished,Cash,Tanza,66108.67,7,4,9/5/2024,11/14/2025
+554,Ibanez,Flaying V,Bass,Maple,New,Credit Card,Trece,61922.63,2,4,6/24/2025,6/24/2025
+555,PRS,Stratocaster,Electric,Rosewood,Used,Credit Card,Bacoor,12012.88,1,4,9/26/2024,8/24/2024
+556,Yamaha,Stratocaster,Acoustic,Mahogany,Used,Cash,Tanza,94393.28,4,5,2/12/2026,12/13/2025
+557,Yamaha,RG,Bass,Mahogany,Used,Credit Card,Dasma,90235.8,1,2,10/4/2024,1/25/2026
+558,Fender,Stratocaster,Acoustic,Mahogany,New,Cash,Trece,97474.32,2,5,10/3/2025,10/9/2025
+559,Ibanez,Stratocaster,Electric,Rosewood,Refurbished,Cash,Imus,21858.74,3,3,3/27/2024,5/23/2024
+560,Fender,Stratocaster,Bass,Rosewood,Refurbished,Cash,Imus,58586.72,9,1,5/3/2025,10/25/2025
+561,Yamaha,RG,Bass,Alder,Used,Credit Card,Trece,21241.65,7,4,12/24/2025,6/22/2025
+562,Yamaha,RG,Acoustic,Mahogany,New,PayPal,Imus,99440.53,3,4,5/9/2024,2/11/2025
+563,PRS,Flaying V,Electric,Mahogany,New,Credit Card,Tanza,68851.9,6,5,11/16/2024,12/5/2025
+564,Yamaha,RG,Electric,Mahogany,Refurbished,Credit Card,Dasma,23542.78,5,3,3/4/2026,3/12/2024
+565,Yamaha,Stratocaster,Acoustic,Rosewood,New,Cash,Tanza,92598.27,4,3,12/20/2024,4/12/2024
+566,Ibanez,Flaying V,Bass,Alder,New,Cash,Imus,17925.35,4,3,12/14/2024,2/28/2026
+567,PRS,Stratocaster,Acoustic,Rosewood,Used,Credit Card,Trece,45782.85,6,2,2/2/2026,6/8/2025
+568,Yamaha,Stratocaster,Electric,Mahogany,Used,PayPal,Imus,46191.44,6,1,7/26/2025,8/3/2025
+569,Ibanez,RG,Electric,Rosewood,Refurbished,Cash,Dasma,93483.64,6,3,4/9/2024,12/20/2024
+570,PRS,Les Paul,Bass,Alder,Refurbished,PayPal,Bacoor,88610.44,7,3,8/26/2025,4/11/2026
+571,Yamaha,Les Paul,Electric,Maple,New,Credit Card,Tanza,85051.56,9,4,9/12/2025,2/18/2025
+572,PRS,RG,Electric,Alder,New,PayPal,Bacoor,11573.92,6,2,5/5/2025,3/21/2026
+573,Ibanez,RG,Acoustic,Rosewood,Used,Cash,Bacoor,99674.92,1,5,12/23/2025,2/20/2026
+574,Fender,Flaying V,Electric,Alder,New,Credit Card,Tanza,89507.62,1,5,11/2/2024,8/30/2024
+575,Fender,Stratocaster,Acoustic,Maple,Used,Credit Card,Imus,75041.06,5,2,2/9/2024,12/5/2025
+576,Gibson,Flaying V,Acoustic,Mahogany,New,PayPal,Bacoor,87302.2,4,4,4/7/2025,7/16/2025
+577,Fender,Flaying V,Bass,Alder,Used,PayPal,Dasma,85563.97,5,3,5/10/2024,10/9/2025
+578,PRS,Flaying V,Bass,Maple,New,Cash,Tanza,90714.86,3,3,12/12/2025,3/30/2024
+579,PRS,RG,Electric,Maple,New,Cash,Trece,62754.33,4,2,9/10/2024,11/26/2024
+580,Yamaha,Stratocaster,Acoustic,Maple,Used,PayPal,Trece,6714.11,1,1,10/19/2025,5/13/2024
+581,Ibanez,RG,Acoustic,Alder,New,Cash,Bacoor,32137.32,5,3,7/9/2025,5/6/2024
+582,PRS,Flaying V,Acoustic,Mahogany,Used,PayPal,Tanza,74966.16,2,3,12/28/2024,1/20/2024
+583,Gibson,RG,Electric,Maple,Used,Cash,Trece,31510.55,7,2,9/23/2025,1/2/2026
+584,Fender,Les Paul,Acoustic,Rosewood,New,Cash,Trece,58173.78,5,5,6/3/2025,6/2/2025
+585,Ibanez,Flaying V,Electric,Alder,Used,Cash,Bacoor,35952.0,9,4,1/28/2025,10/16/2025
+586,PRS,Flaying V,Acoustic,Rosewood,Refurbished,PayPal,Trece,76135.43,4,5,5/29/2025,2/25/2026
+587,PRS,RG,Acoustic,Rosewood,Refurbished,PayPal,Tanza,87998.39,10,2,1/19/2025,7/7/2024
+588,Ibanez,Stratocaster,Bass,Alder,Used,Credit Card,Imus,92230.88,6,2,7/6/2024,4/23/2025
+589,Gibson,RG,Bass,Mahogany,Used,PayPal,Dasma,77387.59,4,2,11/3/2025,8/4/2024
+590,Ibanez,RG,Acoustic,Rosewood,Used,PayPal,Tanza,20026.0,9,4,3/2/2026,4/10/2024
+591,Fender,Flaying V,Acoustic,Mahogany,New,Credit Card,Bacoor,42884.34,1,1,4/22/2025,3/9/2026
+592,Fender,Flaying V,Electric,Alder,Refurbished,Cash,Dasma,76449.05,1,1,2/5/2025,9/18/2024
+593,Fender,Les Paul,Bass,Maple,Used,Credit Card,Imus,76856.06,1,1,5/7/2025,5/20/2024
+594,Ibanez,RG,Bass,Mahogany,New,Credit Card,Imus,7582.2,3,1,7/13/2025,4/8/2025
+595,PRS,RG,Electric,Mahogany,Refurbished,Cash,Imus,78211.01,5,3,7/5/2024,5/25/2025
+596,Fender,Les Paul,Acoustic,Alder,Refurbished,PayPal,Tanza,86157.71,10,2,4/28/2024,11/5/2024
+597,Yamaha,Flaying V,Acoustic,Mahogany,Refurbished,Cash,Bacoor,24515.49,6,1,6/26/2025,5/27/2025
+598,Ibanez,Flaying V,Electric,Maple,Refurbished,Credit Card,Bacoor,85233.23,9,5,12/25/2025,6/10/2025
+599,Yamaha,Les Paul,Acoustic,Rosewood,Used,PayPal,Imus,31917.91,8,4,12/31/2024,10/20/2025
+600,Fender,Flaying V,Bass,Alder,New,Credit Card,Trece,56243.57,2,5,4/2/2025,3/14/2025
+601,Fender,Flaying V,Bass,Maple,Used,Cash,Dasma,89208.97,1,2,3/11/2025,7/14/2024
+602,Ibanez,Stratocaster,Bass,Alder,New,Cash,Dasma,21205.66,10,4,9/5/2024,2/23/2026
+603,PRS,RG,Electric,Alder,Refurbished,Credit Card,Trece,25644.23,7,3,10/6/2025,3/23/2026
+604,Ibanez,Flaying V,Acoustic,Maple,Used,Credit Card,Trece,98337.24,5,4,2/1/2026,5/3/2025
+605,Yamaha,Les Paul,Acoustic,Maple,Refurbished,PayPal,Bacoor,15407.69,7,4,9/5/2025,1/11/2025
+606,Yamaha,Les Paul,Acoustic,Rosewood,Used,PayPal,Trece,75339.43,10,5,4/2/2026,3/19/2024
+607,Gibson,Stratocaster,Acoustic,Maple,New,PayPal,Trece,12612.41,3,3,9/30/2025,8/5/2024
+608,Fender,Stratocaster,Electric,Rosewood,Refurbished,Cash,Trece,41788.77,5,5,12/30/2025,9/23/2025
+609,Fender,Les Paul,Acoustic,Rosewood,New,Cash,Bacoor,93129.53,8,3,6/6/2025,1/27/2025
+610,PRS,Stratocaster,Electric,Rosewood,Used,PayPal,Bacoor,71063.18,7,4,1/1/2024,3/20/2026
+611,PRS,Stratocaster,Acoustic,Maple,Refurbished,Credit Card,Imus,15948.15,7,1,2/3/2024,2/7/2026
+612,Ibanez,Stratocaster,Acoustic,Mahogany,Refurbished,PayPal,Imus,86231.98,5,2,8/13/2024,1/28/2024
+613,Fender,Les Paul,Electric,Maple,New,PayPal,Imus,93511.45,5,5,8/22/2024,3/6/2026
+614,Ibanez,Flaying V,Electric,Mahogany,New,PayPal,Trece,83751.78,3,2,7/23/2025,10/8/2025
+615,Ibanez,Stratocaster,Electric,Mahogany,Used,Cash,Tanza,9311.48,7,4,11/26/2025,3/22/2026
+616,PRS,Stratocaster,Bass,Rosewood,New,PayPal,Bacoor,41370.15,8,4,1/26/2025,11/30/2025
+617,Yamaha,RG,Electric,Alder,Refurbished,Cash,Imus,67952.85,3,3,5/3/2026,4/1/2026
+618,Gibson,Flaying V,Electric,Rosewood,Used,Credit Card,Trece,95313.51,5,1,9/26/2024,2/16/2026
+619,Ibanez,Les Paul,Electric,Mahogany,Used,Cash,Trece,5692.68,9,5,3/30/2025,7/21/2025
+620,Gibson,Les Paul,Acoustic,Alder,New,Cash,Trece,56718.82,10,2,3/2/2024,6/7/2024
+621,Ibanez,RG,Bass,Alder,New,Cash,Dasma,68913.62,3,5,9/8/2025,1/29/2026
+622,Ibanez,Flaying V,Electric,Alder,New,Credit Card,Imus,86039.52,3,1,1/21/2026,4/29/2026
+623,PRS,Les Paul,Bass,Maple,Refurbished,PayPal,Imus,28409.99,6,1,2/24/2025,1/22/2025
+624,Ibanez,RG,Bass,Alder,Refurbished,PayPal,Bacoor,64709.44,10,2,7/16/2025,8/31/2024
+625,Fender,Flaying V,Acoustic,Mahogany,New,PayPal,Bacoor,63464.71,10,5,5/6/2025,12/6/2025
+626,Fender,RG,Electric,Maple,Refurbished,PayPal,Bacoor,37756.84,10,5,6/30/2025,10/18/2025
+627,PRS,Les Paul,Electric,Maple,New,Credit Card,Tanza,41929.21,6,1,10/27/2025,4/27/2025
+628,Ibanez,Les Paul,Electric,Rosewood,Used,Cash,Tanza,84978.73,1,2,4/7/2024,12/13/2024
+629,Yamaha,Les Paul,Electric,Rosewood,Refurbished,PayPal,Imus,38944.65,10,5,2/4/2026,8/13/2025
+630,Fender,Flaying V,Acoustic,Alder,Refurbished,Cash,Trece,77186.5,3,2,9/8/2024,4/15/2026
+631,Gibson,Stratocaster,Electric,Maple,Used,PayPal,Imus,95571.37,5,5,2/4/2026,3/18/2026
+632,Yamaha,Les Paul,Bass,Rosewood,Refurbished,Credit Card,Imus,68969.06,1,1,10/10/2025,9/8/2024
+633,Fender,Les Paul,Bass,Mahogany,Refurbished,Cash,Imus,86168.29,9,2,6/11/2025,9/13/2024
+634,Gibson,Les Paul,Electric,Rosewood,Refurbished,Cash,Trece,88189.35,10,3,4/12/2024,4/3/2024
+635,Yamaha,Les Paul,Bass,Maple,Refurbished,Cash,Imus,93637.65,8,3,7/30/2025,9/12/2024
+636,Ibanez,Les Paul,Bass,Rosewood,Refurbished,Cash,Bacoor,41613.7,2,3,7/16/2024,5/5/2024
+637,PRS,Flaying V,Electric,Mahogany,New,Cash,Bacoor,59201.09,5,2,3/11/2026,6/14/2024
+638,PRS,RG,Bass,Rosewood,Refurbished,Credit Card,Tanza,9794.74,4,1,11/26/2024,6/16/2024
+639,Gibson,Flaying V,Electric,Mahogany,New,Credit Card,Dasma,37411.35,4,5,5/20/2024,2/28/2025
+640,Yamaha,Stratocaster,Electric,Rosewood,Refurbished,Cash,Tanza,32676.34,7,3,1/22/2025,9/1/2025
+641,Yamaha,Les Paul,Acoustic,Rosewood,New,PayPal,Trece,50471.48,4,2,10/18/2024,7/6/2024
+642,Gibson,RG,Electric,Mahogany,New,Cash,Imus,9973.0,9,2,4/14/2024,2/18/2026
+643,Gibson,Flaying V,Bass,Rosewood,Used,Credit Card,Dasma,41987.47,9,2,3/26/2026,2/17/2026
+644,Ibanez,Flaying V,Acoustic,Rosewood,New,Cash,Imus,84308.6,4,5,4/27/2026,8/19/2024
+645,Gibson,Les Paul,Bass,Alder,New,Cash,Trece,20995.12,3,1,10/5/2025,3/26/2024
+646,Ibanez,Stratocaster,Acoustic,Maple,Used,Cash,Dasma,55507.8,3,4,3/10/2025,4/15/2026
+647,Yamaha,RG,Bass,Maple,New,Cash,Trece,74790.7,3,3,10/18/2025,12/10/2025
+648,Fender,Stratocaster,Bass,Maple,New,PayPal,Imus,21863.48,2,3,9/3/2024,4/10/2025
+649,PRS,RG,Electric,Maple,New,Credit Card,Imus,41717.23,10,5,9/17/2024,1/15/2026
+650,Fender,RG,Electric,Alder,New,PayPal,Bacoor,45354.36,5,5,1/25/2025,2/3/2024
+651,Gibson,Les Paul,Acoustic,Rosewood,New,Credit Card,Dasma,55466.31,2,3,8/20/2025,2/10/2025
+652,Ibanez,Stratocaster,Electric,Rosewood,New,Cash,Trece,22253.54,2,1,3/9/2025,10/12/2025
+653,Yamaha,Stratocaster,Bass,Rosewood,Used,Cash,Tanza,82022.09,10,4,7/18/2024,8/26/2025
+654,Fender,Les Paul,Bass,Maple,Refurbished,Cash,Trece,49135.27,2,4,2/24/2026,1/26/2024
+655,Ibanez,Stratocaster,Bass,Alder,Used,Cash,Bacoor,31086.99,7,2,9/17/2025,1/27/2024
+656,Fender,Flaying V,Bass,Maple,Used,Cash,Trece,54476.32,1,3,9/25/2025,12/3/2024
+657,Yamaha,Flaying V,Electric,Rosewood,New,Credit Card,Dasma,53760.5,6,3,2/16/2025,4/30/2026
+658,Ibanez,Stratocaster,Bass,Rosewood,Refurbished,Credit Card,Trece,35459.48,10,1,8/14/2024,4/26/2024
+659,Fender,Stratocaster,Bass,Maple,New,Cash,Dasma,89099.54,4,1,11/5/2025,5/10/2024
+660,Ibanez,Flaying V,Electric,Maple,Refurbished,Credit Card,Trece,27098.91,1,1,7/7/2025,7/28/2025
+661,Yamaha,Les Paul,Acoustic,Mahogany,Refurbished,PayPal,Bacoor,48394.41,9,3,3/14/2025,1/21/2025
+662,Gibson,RG,Electric,Alder,Used,Credit Card,Bacoor,68303.36,1,3,2/19/2026,8/22/2025
+663,Yamaha,RG,Electric,Rosewood,New,PayPal,Tanza,84588.83,4,5,12/5/2024,12/26/2024
+664,Fender,Stratocaster,Acoustic,Alder,Refurbished,Cash,Bacoor,55873.98,9,3,8/9/2024,12/4/2024
+665,Gibson,Flaying V,Acoustic,Rosewood,New,Cash,Imus,18156.32,3,4,9/14/2024,4/14/2024
+666,Fender,Les Paul,Bass,Maple,Refurbished,Cash,Imus,38391.11,8,1,4/14/2026,1/26/2025
+667,Yamaha,Les Paul,Bass,Alder,Refurbished,PayPal,Imus,59778.51,9,2,7/15/2024,8/11/2025
+668,Yamaha,RG,Electric,Mahogany,New,Credit Card,Trece,75072.38,8,4,3/4/2025,4/19/2024
+669,Fender,RG,Electric,Mahogany,New,PayPal,Tanza,20216.56,5,2,2/5/2024,7/25/2025
+670,Gibson,Stratocaster,Bass,Mahogany,New,PayPal,Dasma,54665.11,5,3,4/8/2026,10/3/2024
+671,PRS,RG,Electric,Maple,Used,Credit Card,Imus,6657.07,5,1,12/3/2025,1/8/2024
+672,Ibanez,RG,Electric,Alder,Refurbished,Cash,Imus,54839.52,5,4,1/4/2026,3/31/2024
+673,Yamaha,RG,Electric,Alder,Refurbished,PayPal,Bacoor,42037.7,10,4,12/16/2024,2/1/2026
+674,Ibanez,Les Paul,Acoustic,Rosewood,Refurbished,Credit Card,Dasma,43303.21,8,5,2/22/2025,11/3/2024
+675,Yamaha,RG,Electric,Maple,New,Cash,Tanza,53190.0,9,4,6/16/2024,5/6/2026
+676,Ibanez,Stratocaster,Acoustic,Mahogany,New,Credit Card,Imus,61596.97,6,5,1/24/2026,6/21/2025
+677,Yamaha,RG,Acoustic,Rosewood,Used,Cash,Tanza,89642.31,1,1,2/24/2026,3/18/2026
+678,Yamaha,RG,Bass,Alder,New,PayPal,Dasma,10824.01,3,4,11/23/2024,3/17/2026
+679,Yamaha,RG,Electric,Rosewood,New,PayPal,Bacoor,20941.7,2,1,10/14/2025,2/9/2026
+680,Ibanez,RG,Acoustic,Alder,Refurbished,Credit Card,Trece,43650.49,6,4,3/22/2024,5/31/2025
+681,Yamaha,Stratocaster,Acoustic,Alder,Used,Credit Card,Bacoor,81814.47,6,2,7/1/2025,10/12/2025
+682,PRS,Stratocaster,Bass,Mahogany,Used,Credit Card,Bacoor,55552.38,9,4,5/17/2024,3/17/2026
+683,Ibanez,Les Paul,Electric,Mahogany,Refurbished,PayPal,Bacoor,16552.48,5,1,7/28/2025,10/3/2025
+684,PRS,Les Paul,Bass,Rosewood,New,Cash,Imus,42081.78,8,5,2/28/2024,6/28/2025
+685,Fender,Stratocaster,Acoustic,Rosewood,Used,Credit Card,Bacoor,92391.0,9,4,2/10/2026,2/20/2025
+686,Gibson,Flaying V,Electric,Rosewood,Used,Credit Card,Dasma,66786.38,8,1,10/11/2025,1/22/2025
+687,Ibanez,RG,Electric,Rosewood,Used,Cash,Tanza,35426.91,3,4,6/1/2024,1/4/2026
+688,Ibanez,Stratocaster,Bass,Mahogany,New,Cash,Bacoor,28636.31,9,2,5/24/2025,1/9/2026
+689,Yamaha,Flaying V,Electric,Maple,New,PayPal,Bacoor,53668.51,2,2,5/9/2024,8/7/2025
+690,PRS,Stratocaster,Bass,Maple,New,Cash,Trece,67447.08,7,1,2/27/2024,8/23/2024
+691,Yamaha,RG,Acoustic,Alder,New,Cash,Dasma,21872.37,6,3,6/18/2025,3/9/2026
+692,Yamaha,Stratocaster,Electric,Rosewood,New,Credit Card,Imus,90695.22,5,4,2/9/2025,1/28/2025
+693,PRS,RG,Bass,Mahogany,New,Cash,Tanza,14243.13,10,4,6/20/2024,2/26/2025
+694,Gibson,Les Paul,Acoustic,Mahogany,Refurbished,PayPal,Trece,33672.61,5,1,1/24/2025,2/17/2025
+695,Fender,Stratocaster,Acoustic,Maple,Used,Credit Card,Dasma,28959.87,7,1,9/1/2025,10/26/2024
+696,Fender,Flaying V,Bass,Alder,Refurbished,Credit Card,Bacoor,43370.57,5,4,1/9/2025,9/22/2025
+697,Ibanez,RG,Electric,Rosewood,Refurbished,Cash,Imus,70059.26,1,4,1/13/2024,2/16/2026
+698,PRS,Les Paul,Electric,Maple,Refurbished,Cash,Trece,35595.02,8,4,1/11/2026,7/27/2024
+699,Yamaha,Les Paul,Bass,Alder,New,Cash,Bacoor,53234.38,8,5,4/7/2026,1/19/2025
+700,Gibson,Les Paul,Electric,Mahogany,New,PayPal,Tanza,62271.97,4,3,4/11/2026,12/16/2025
+701,Yamaha,Flaying V,Acoustic,Alder,New,Credit Card,Trece,87456.01,6,3,12/14/2024,2/17/2025
+702,Ibanez,Flaying V,Acoustic,Alder,Used,Credit Card,Dasma,71778.46,3,5,3/6/2025,10/12/2025
+703,Yamaha,Stratocaster,Electric,Alder,Used,PayPal,Bacoor,10889.6,6,2,5/21/2024,2/6/2025
+704,PRS,RG,Bass,Alder,New,Cash,Trece,40939.99,2,2,5/29/2024,6/24/2025
+705,Yamaha,Les Paul,Electric,Maple,Refurbished,Credit Card,Tanza,73630.88,2,5,5/31/2025,8/13/2025
+706,Yamaha,RG,Electric,Alder,Refurbished,Credit Card,Trece,88900.1,7,1,11/13/2024,11/25/2025
+707,Gibson,Stratocaster,Bass,Rosewood,Used,PayPal,Imus,52381.55,7,3,4/5/2026,4/3/2024
+708,Ibanez,Stratocaster,Electric,Mahogany,Used,Credit Card,Imus,68469.97,10,2,1/23/2024,4/28/2024
+709,Yamaha,RG,Electric,Alder,Used,Cash,Tanza,36676.36,3,4,4/30/2024,2/14/2024
+710,PRS,Stratocaster,Acoustic,Mahogany,Used,Cash,Trece,44147.41,8,2,8/11/2025,6/15/2024
+711,Gibson,Flaying V,Electric,Maple,Used,Cash,Dasma,36801.4,9,1,11/10/2024,3/24/2026
+712,Fender,RG,Acoustic,Mahogany,Refurbished,Credit Card,Dasma,76318.6,8,3,6/5/2024,7/23/2024
+713,Yamaha,Stratocaster,Bass,Alder,Refurbished,Credit Card,Trece,70826.56,4,5,7/12/2024,9/6/2024
+714,Yamaha,Flaying V,Electric,Rosewood,Refurbished,PayPal,Tanza,21248.56,5,5,4/2/2026,2/14/2024
+715,Yamaha,Stratocaster,Bass,Maple,Refurbished,PayPal,Imus,20304.1,5,1,4/5/2024,4/18/2025
+716,Yamaha,Flaying V,Bass,Alder,Used,Credit Card,Imus,62392.56,4,3,6/28/2024,4/15/2024
+717,Yamaha,Flaying V,Bass,Maple,Used,PayPal,Bacoor,23810.4,8,2,1/12/2026,1/5/2026
+718,Fender,Stratocaster,Electric,Mahogany,Refurbished,Credit Card,Bacoor,86753.6,10,2,11/4/2024,1/21/2026
+719,PRS,Les Paul,Electric,Rosewood,New,Credit Card,Dasma,70862.6,5,5,4/20/2025,4/15/2024
+720,Fender,Les Paul,Electric,Maple,Refurbished,Cash,Tanza,26715.71,3,5,4/16/2024,9/12/2024
+721,Gibson,RG,Acoustic,Alder,New,Credit Card,Tanza,76538.35,6,4,4/21/2024,5/20/2024
+722,Fender,Stratocaster,Electric,Maple,Used,Credit Card,Bacoor,47746.35,9,4,1/30/2024,9/13/2025
+723,Gibson,Stratocaster,Bass,Maple,Refurbished,Cash,Dasma,21855.78,8,4,2/17/2026,8/26/2025
+724,Fender,Flaying V,Bass,Alder,Refurbished,PayPal,Tanza,44624.32,1,1,4/18/2025,11/9/2025
+725,Ibanez,Stratocaster,Bass,Alder,Used,Cash,Imus,98283.72,6,2,10/11/2025,10/23/2025
+726,Ibanez,Les Paul,Bass,Maple,New,Cash,Trece,59291.3,7,5,7/28/2025,6/7/2024
+727,PRS,Les Paul,Acoustic,Alder,Used,Credit Card,Tanza,23484.24,6,4,3/2/2025,2/6/2026
+728,PRS,Les Paul,Bass,Mahogany,Refurbished,Cash,Tanza,34239.16,10,5,7/1/2024,1/23/2026
+729,Yamaha,Flaying V,Bass,Mahogany,New,PayPal,Trece,54464.8,9,2,11/1/2025,9/6/2024
+730,PRS,Stratocaster,Acoustic,Rosewood,Used,PayPal,Imus,71640.01,10,2,2/28/2026,3/9/2025
+731,Fender,Flaying V,Acoustic,Alder,Used,PayPal,Tanza,57176.08,10,3,11/7/2025,8/20/2024
+732,Ibanez,Stratocaster,Bass,Alder,New,Cash,Tanza,95018.58,2,2,8/11/2025,2/19/2025
+733,PRS,Stratocaster,Electric,Mahogany,New,Credit Card,Dasma,30812.29,4,4,2/7/2024,8/1/2025
+734,Gibson,Les Paul,Acoustic,Rosewood,Used,PayPal,Tanza,56522.1,8,3,6/19/2024,9/3/2024
+735,PRS,Flaying V,Electric,Mahogany,Used,PayPal,Trece,61311.85,8,4,12/22/2025,8/5/2025
+736,Yamaha,Les Paul,Acoustic,Rosewood,Refurbished,Credit Card,Imus,46584.16,2,1,3/22/2025,9/5/2024
+737,Yamaha,Les Paul,Acoustic,Mahogany,Refurbished,Credit Card,Bacoor,88110.24,8,5,7/2/2025,12/17/2024
+738,Gibson,RG,Electric,Maple,Used,Credit Card,Bacoor,92092.99,9,5,3/26/2024,8/8/2024
+739,Gibson,Les Paul,Acoustic,Maple,Refurbished,Cash,Dasma,65884.17,4,2,3/15/2024,2/11/2024
+740,Ibanez,Stratocaster,Acoustic,Mahogany,Refurbished,Cash,Dasma,33079.38,9,1,6/26/2025,1/12/2025
+741,Yamaha,Les Paul,Acoustic,Alder,Used,PayPal,Dasma,95108.18,7,3,12/8/2025,1/15/2025
+742,PRS,Les Paul,Acoustic,Maple,Used,Credit Card,Dasma,19775.39,9,3,6/14/2024,5/13/2025
+743,Ibanez,Flaying V,Acoustic,Rosewood,Refurbished,PayPal,Imus,80278.79,8,3,7/9/2025,9/8/2024
+744,Gibson,Les Paul,Electric,Rosewood,Refurbished,PayPal,Bacoor,61367.65,8,3,4/27/2026,3/27/2026
+745,Gibson,Stratocaster,Acoustic,Maple,New,PayPal,Tanza,5541.38,6,4,10/22/2024,3/11/2024
+746,Yamaha,Flaying V,Acoustic,Maple,Used,Credit Card,Bacoor,17183.34,8,4,2/8/2026,1/5/2025
+747,Ibanez,Stratocaster,Acoustic,Maple,Used,Credit Card,Dasma,68148.2,10,3,1/17/2026,1/8/2025
+748,Ibanez,Flaying V,Acoustic,Mahogany,Used,Cash,Imus,86231.08,4,2,3/22/2025,2/15/2026
+749,Ibanez,Les Paul,Acoustic,Alder,Used,Cash,Dasma,43283.91,1,1,6/25/2024,7/5/2025
+750,Fender,Les Paul,Acoustic,Rosewood,Refurbished,Credit Card,Dasma,46554.63,2,2,2/23/2026,7/17/2025
+751,Gibson,Flaying V,Bass,Maple,New,Credit Card,Trece,81012.37,2,5,10/15/2024,11/4/2024
+752,Fender,Les Paul,Acoustic,Maple,Used,Cash,Imus,41029.24,10,3,7/16/2025,12/2/2024
+753,PRS,Les Paul,Acoustic,Mahogany,New,Credit Card,Trece,64887.36,3,4,6/20/2025,3/9/2025
+754,Fender,Flaying V,Acoustic,Alder,Refurbished,PayPal,Tanza,36638.93,2,3,8/30/2024,4/16/2025
+755,PRS,Les Paul,Bass,Maple,New,PayPal,Bacoor,89141.99,6,4,12/19/2024,2/24/2026
+756,PRS,RG,Bass,Rosewood,New,Credit Card,Dasma,51118.64,3,3,2/20/2026,1/8/2026
+757,PRS,RG,Bass,Rosewood,Used,Cash,Trece,10809.04,2,4,11/24/2025,3/15/2024
+758,Ibanez,Stratocaster,Bass,Rosewood,Refurbished,PayPal,Bacoor,68809.77,8,3,3/24/2025,1/31/2025
+759,Yamaha,Stratocaster,Electric,Mahogany,New,PayPal,Trece,10344.97,4,5,9/4/2025,1/23/2024
+760,Fender,Flaying V,Bass,Maple,New,Credit Card,Bacoor,56836.98,3,3,1/23/2026,5/4/2026
+761,Fender,Stratocaster,Acoustic,Alder,New,Credit Card,Dasma,93834.53,8,5,8/12/2025,3/2/2026
+762,Yamaha,Flaying V,Bass,Maple,Used,Credit Card,Tanza,25328.49,9,4,8/10/2024,10/9/2024
+763,Gibson,Flaying V,Bass,Maple,New,Credit Card,Dasma,91659.07,1,3,11/10/2024,1/1/2026
+764,PRS,Flaying V,Acoustic,Rosewood,New,Cash,Bacoor,90274.71,6,3,5/20/2024,9/26/2024
+765,Ibanez,Stratocaster,Electric,Alder,Used,Credit Card,Tanza,43363.19,1,3,6/4/2024,1/1/2025
+766,Ibanez,Les Paul,Electric,Rosewood,New,PayPal,Imus,41548.57,8,3,3/20/2024,11/29/2025
+767,PRS,Stratocaster,Electric,Alder,New,PayPal,Dasma,13514.07,9,3,11/18/2025,9/16/2024
+768,Yamaha,Stratocaster,Bass,Maple,Refurbished,Credit Card,Bacoor,99439.66,4,3,9/18/2024,1/16/2024
+769,Fender,Flaying V,Bass,Alder,Used,Credit Card,Dasma,26798.2,2,1,11/12/2025,6/14/2024
+770,Yamaha,Flaying V,Acoustic,Maple,New,PayPal,Tanza,27316.0,5,5,2/13/2024,3/31/2025
+771,Gibson,RG,Acoustic,Rosewood,Used,PayPal,Bacoor,5332.93,7,2,9/12/2024,11/15/2024
+772,Yamaha,Flaying V,Bass,Mahogany,New,Cash,Dasma,99446.62,10,1,6/13/2024,12/12/2024
+773,PRS,Flaying V,Electric,Maple,New,PayPal,Dasma,99915.25,5,5,11/12/2025,1/5/2025
+774,Ibanez,RG,Bass,Rosewood,Used,Credit Card,Imus,94538.22,2,2,7/29/2024,10/28/2024
+775,Yamaha,Stratocaster,Electric,Rosewood,Used,Credit Card,Trece,46579.02,6,4,8/11/2024,3/19/2026
+776,Ibanez,RG,Bass,Maple,Refurbished,Credit Card,Bacoor,78605.62,8,3,10/17/2024,10/9/2024
+777,Yamaha,Flaying V,Bass,Maple,New,Credit Card,Bacoor,10805.21,2,5,10/10/2025,11/29/2024
+778,Fender,Stratocaster,Acoustic,Alder,Refurbished,Cash,Tanza,25629.72,8,5,5/30/2024,1/9/2025
+779,Fender,Les Paul,Electric,Maple,Refurbished,Credit Card,Imus,26911.54,9,3,1/25/2025,8/22/2024
+780,Fender,Flaying V,Bass,Alder,Used,Cash,Dasma,17135.72,6,5,5/26/2025,11/12/2025
+781,Ibanez,Les Paul,Electric,Maple,Used,PayPal,Imus,50866.71,6,1,9/16/2024,8/1/2025
+782,Gibson,RG,Acoustic,Alder,Used,Credit Card,Imus,98541.61,3,3,9/10/2024,3/11/2025
+783,Fender,Flaying V,Bass,Rosewood,New,Credit Card,Tanza,10977.42,4,3,3/26/2026,8/16/2025
+784,Fender,Stratocaster,Bass,Alder,Used,PayPal,Trece,39906.79,9,4,5/19/2025,5/2/2026
+785,Ibanez,Flaying V,Bass,Rosewood,Used,Cash,Trece,9653.67,1,2,5/25/2024,1/11/2026
+786,PRS,Flaying V,Bass,Alder,Used,PayPal,Bacoor,71888.12,1,3,2/11/2026,4/15/2024
+787,Fender,Les Paul,Electric,Alder,Refurbished,PayPal,Bacoor,44073.84,10,3,2/17/2026,3/21/2026
+788,Yamaha,RG,Acoustic,Maple,New,PayPal,Tanza,17666.18,2,1,4/20/2026,10/10/2025
+789,PRS,Les Paul,Acoustic,Alder,Used,Credit Card,Dasma,12574.9,3,5,8/27/2024,4/2/2024
+790,Ibanez,RG,Acoustic,Alder,New,Cash,Trece,86291.74,7,1,12/25/2025,9/21/2024
+791,PRS,Flaying V,Acoustic,Alder,New,Credit Card,Trece,52296.44,2,3,3/7/2026,5/11/2024
+792,Yamaha,Flaying V,Electric,Maple,Refurbished,Cash,Imus,47941.65,1,2,6/22/2024,9/12/2025
+793,Yamaha,Les Paul,Acoustic,Rosewood,Refurbished,PayPal,Tanza,94856.49,1,4,8/1/2024,3/31/2024
+794,Yamaha,Stratocaster,Acoustic,Alder,Refurbished,Cash,Bacoor,7173.65,5,5,4/22/2024,12/5/2025
+795,Yamaha,Flaying V,Acoustic,Alder,Used,Credit Card,Trece,85692.34,8,4,12/17/2024,9/7/2024
+796,Gibson,Stratocaster,Electric,Maple,Refurbished,Cash,Tanza,53440.37,3,2,3/15/2025,6/26/2024
+797,Ibanez,Flaying V,Acoustic,Rosewood,Refurbished,Credit Card,Dasma,57285.26,4,1,2/15/2024,2/6/2026
+798,PRS,RG,Acoustic,Alder,Refurbished,PayPal,Dasma,66552.59,9,4,1/9/2026,12/8/2025
+799,Yamaha,RG,Electric,Mahogany,New,Cash,Trece,45573.78,10,4,3/4/2025,11/29/2024
+800,PRS,Flaying V,Acoustic,Mahogany,New,PayPal,Tanza,43204.22,9,1,6/4/2025,2/10/2025
+801,Yamaha,Flaying V,Electric,Rosewood,New,Cash,Bacoor,38685.37,9,1,6/14/2025,10/24/2025
+802,Fender,RG,Bass,Mahogany,Used,Credit Card,Imus,9519.7,8,5,5/14/2025,4/8/2024
+803,Gibson,RG,Electric,Mahogany,New,Cash,Imus,20955.26,1,1,5/6/2026,9/1/2025
+804,Fender,Les Paul,Bass,Maple,New,Cash,Imus,82595.13,6,1,11/26/2024,6/15/2025
+805,Yamaha,Stratocaster,Bass,Alder,Refurbished,Credit Card,Imus,83724.7,3,4,9/28/2024,9/3/2025
+806,Ibanez,Les Paul,Electric,Mahogany,New,Cash,Imus,93676.8,2,4,9/20/2024,1/1/2024
+807,Fender,Flaying V,Acoustic,Mahogany,New,PayPal,Trece,62563.26,6,5,3/26/2025,5/11/2025
+808,PRS,RG,Bass,Mahogany,New,Credit Card,Dasma,27643.69,10,2,1/24/2025,8/18/2025
+809,PRS,Stratocaster,Acoustic,Alder,New,PayPal,Trece,53859.61,3,1,2/9/2026,7/12/2024
+810,Yamaha,RG,Acoustic,Rosewood,Used,Credit Card,Imus,78474.98,2,3,7/26/2024,1/3/2024
+811,PRS,Stratocaster,Electric,Maple,Used,Credit Card,Trece,33360.26,1,1,4/24/2025,1/8/2025
+812,Fender,Les Paul,Bass,Mahogany,Refurbished,PayPal,Bacoor,59088.67,5,1,3/6/2025,2/3/2024
+813,Fender,Stratocaster,Acoustic,Alder,Used,PayPal,Trece,93195.49,3,4,12/8/2025,3/17/2024
+814,PRS,Flaying V,Electric,Mahogany,Refurbished,PayPal,Tanza,78760.91,8,2,2/12/2026,8/16/2024
+815,Yamaha,Les Paul,Electric,Mahogany,Used,PayPal,Trece,62045.17,10,1,4/28/2026,11/26/2024
+816,Fender,RG,Electric,Alder,New,Credit Card,Bacoor,71976.85,2,4,10/10/2024,9/16/2025
+817,Ibanez,Les Paul,Acoustic,Mahogany,Used,Cash,Bacoor,32813.06,3,4,8/24/2024,4/19/2025
+818,Fender,Stratocaster,Electric,Mahogany,Used,Credit Card,Imus,56223.29,2,4,8/7/2025,3/4/2025
+819,Yamaha,Stratocaster,Electric,Rosewood,New,PayPal,Dasma,82574.57,4,4,3/18/2025,11/18/2025
+820,Gibson,Les Paul,Bass,Rosewood,Refurbished,Credit Card,Trece,11915.55,6,5,10/17/2024,8/14/2025
+821,Fender,Les Paul,Acoustic,Maple,Used,PayPal,Tanza,34614.98,9,3,3/28/2024,8/3/2025
+822,Gibson,RG,Bass,Rosewood,Refurbished,PayPal,Tanza,28653.84,3,2,3/15/2025,8/19/2024
+823,Ibanez,Flaying V,Electric,Rosewood,New,PayPal,Tanza,22927.49,10,3,12/18/2024,3/24/2024
+824,PRS,RG,Bass,Rosewood,Used,PayPal,Trece,67360.64,6,2,2/5/2024,4/7/2025
+825,Ibanez,Les Paul,Electric,Maple,Refurbished,Credit Card,Dasma,92711.79,8,4,7/25/2025,7/27/2025
+826,Ibanez,RG,Bass,Rosewood,Used,Cash,Imus,95212.77,2,5,6/25/2025,12/8/2024
+827,Gibson,RG,Bass,Mahogany,New,Cash,Trece,25115.8,6,2,6/8/2025,4/28/2025
+828,Gibson,Flaying V,Electric,Maple,New,Cash,Bacoor,84723.22,2,1,3/13/2024,4/29/2026
+829,Gibson,Flaying V,Bass,Maple,Refurbished,Credit Card,Bacoor,33630.86,3,1,3/13/2026,2/2/2026
+830,Ibanez,Flaying V,Bass,Mahogany,Refurbished,Cash,Bacoor,79741.86,2,1,8/7/2025,1/7/2026
+831,PRS,Stratocaster,Acoustic,Rosewood,Used,PayPal,Bacoor,64495.12,7,1,3/29/2024,10/18/2025
+832,Fender,RG,Acoustic,Mahogany,Used,Credit Card,Tanza,59760.68,1,2,7/25/2024,11/27/2024
+833,Yamaha,Les Paul,Bass,Alder,Used,Credit Card,Imus,33526.36,8,1,4/15/2025,10/18/2025
+834,PRS,Stratocaster,Electric,Alder,Used,Credit Card,Imus,54798.16,4,3,5/2/2025,7/7/2025
+835,Ibanez,Stratocaster,Electric,Maple,Used,Credit Card,Trece,68838.24,4,5,8/1/2025,1/30/2025
+836,Yamaha,Les Paul,Acoustic,Mahogany,Refurbished,Cash,Imus,30089.82,7,2,1/19/2026,7/24/2025
+837,Gibson,Flaying V,Acoustic,Maple,Refurbished,PayPal,Trece,15319.61,9,1,2/25/2026,5/21/2024
+838,Ibanez,Flaying V,Electric,Rosewood,Refurbished,Cash,Dasma,94163.4,5,1,7/14/2024,7/29/2024
+839,Yamaha,Les Paul,Acoustic,Mahogany,Refurbished,Credit Card,Tanza,53085.02,4,4,2/12/2024,12/22/2024
+840,Gibson,Stratocaster,Acoustic,Rosewood,Used,Cash,Trece,37501.2,10,5,1/4/2025,9/24/2024
+841,Ibanez,RG,Electric,Alder,Refurbished,PayPal,Dasma,35485.03,5,2,4/5/2024,5/20/2025
+842,PRS,Les Paul,Electric,Alder,New,Cash,Imus,81979.63,4,5,10/26/2024,3/20/2026
+843,Fender,RG,Electric,Maple,Used,PayPal,Dasma,93628.08,10,1,2/1/2026,10/26/2025
+844,Ibanez,RG,Bass,Mahogany,Used,Credit Card,Imus,8378.72,2,2,4/12/2024,5/1/2025
+845,PRS,Flaying V,Electric,Rosewood,Used,Cash,Trece,13407.89,5,3,4/8/2026,7/19/2025
+846,Gibson,Les Paul,Bass,Alder,Used,PayPal,Trece,27693.56,3,2,1/9/2024,3/22/2025
+847,Fender,Flaying V,Electric,Maple,New,PayPal,Trece,35864.19,3,2,4/13/2026,7/9/2025
+848,PRS,RG,Bass,Maple,Refurbished,Credit Card,Imus,35528.78,5,3,7/12/2024,5/6/2024
+849,PRS,Les Paul,Electric,Alder,New,Cash,Dasma,57982.52,2,2,2/5/2026,7/6/2025
+850,PRS,Les Paul,Acoustic,Mahogany,New,Cash,Tanza,19560.26,10,1,1/19/2026,2/27/2024
+851,Fender,Flaying V,Acoustic,Mahogany,New,Credit Card,Bacoor,53864.59,8,2,1/26/2026,6/18/2025
+852,Yamaha,Stratocaster,Electric,Alder,Used,Cash,Dasma,35843.79,10,2,7/6/2025,9/24/2024
+853,Yamaha,Flaying V,Electric,Maple,New,Cash,Trece,32970.4,10,1,6/22/2025,11/7/2025
+854,Gibson,Flaying V,Electric,Rosewood,Used,Credit Card,Bacoor,77818.26,10,5,2/3/2025,3/31/2025
+855,Yamaha,Flaying V,Acoustic,Maple,Used,Credit Card,Bacoor,78778.68,10,2,3/20/2025,9/20/2024
+856,Gibson,RG,Acoustic,Mahogany,New,Credit Card,Bacoor,17671.03,10,3,11/23/2025,8/9/2024
+857,Yamaha,Stratocaster,Acoustic,Alder,New,PayPal,Imus,80116.06,5,4,9/12/2025,1/22/2024
+858,Gibson,RG,Bass,Maple,Refurbished,Cash,Dasma,76834.21,8,5,1/16/2025,9/24/2025
+859,Yamaha,Les Paul,Electric,Alder,New,Cash,Tanza,87606.59,9,1,6/6/2024,3/25/2024
+860,PRS,Stratocaster,Acoustic,Rosewood,Used,Credit Card,Imus,7760.78,1,1,4/20/2025,9/23/2025
+861,PRS,Flaying V,Bass,Maple,Refurbished,Cash,Tanza,67101.07,1,1,9/13/2025,3/25/2024
+862,Yamaha,Stratocaster,Bass,Maple,New,PayPal,Dasma,35749.75,6,1,2/28/2024,4/15/2025
+863,Fender,RG,Acoustic,Rosewood,Used,Credit Card,Bacoor,67685.44,7,5,10/24/2025,1/10/2024
+864,PRS,Flaying V,Bass,Rosewood,Used,Cash,Bacoor,88189.12,7,5,5/9/2025,11/20/2025
+865,PRS,Flaying V,Electric,Alder,New,Credit Card,Dasma,30432.14,2,4,12/26/2024,3/8/2026
+866,Yamaha,RG,Electric,Rosewood,Refurbished,Credit Card,Bacoor,17968.37,9,4,11/1/2025,10/1/2025
+867,Yamaha,Les Paul,Acoustic,Mahogany,New,Credit Card,Bacoor,78476.58,4,1,4/26/2024,8/27/2024
+868,Ibanez,Les Paul,Electric,Mahogany,New,PayPal,Trece,31329.7,9,4,1/1/2026,5/29/2025
+869,Gibson,RG,Bass,Alder,New,Credit Card,Bacoor,6700.18,2,3,2/11/2025,7/17/2025
+870,PRS,Stratocaster,Electric,Mahogany,Refurbished,Credit Card,Bacoor,14546.82,3,5,3/20/2025,7/16/2024
+871,Fender,Les Paul,Acoustic,Mahogany,New,Cash,Dasma,47370.85,8,4,12/8/2024,3/1/2025
+872,PRS,Flaying V,Bass,Alder,Refurbished,Cash,Bacoor,43765.27,1,2,1/12/2026,1/22/2026
+873,Yamaha,RG,Electric,Rosewood,Used,Cash,Imus,96737.46,6,3,3/9/2024,3/16/2024
+874,Fender,RG,Electric,Mahogany,Refurbished,Credit Card,Tanza,57287.81,3,3,11/3/2025,11/19/2024
+875,PRS,RG,Acoustic,Mahogany,New,PayPal,Imus,7704.16,5,3,9/24/2025,11/28/2024
+876,Fender,RG,Acoustic,Maple,Refurbished,PayPal,Dasma,45575.44,3,5,3/5/2025,6/1/2025
+877,Fender,Stratocaster,Acoustic,Rosewood,New,PayPal,Imus,60410.95,2,3,10/27/2024,8/2/2024
+878,PRS,Flaying V,Bass,Rosewood,Refurbished,PayPal,Trece,18842.3,8,3,10/17/2024,9/3/2024
+879,Ibanez,Stratocaster,Bass,Mahogany,Refurbished,Credit Card,Tanza,38574.77,10,2,1/9/2026,8/19/2025
+880,Gibson,Flaying V,Bass,Mahogany,Refurbished,Cash,Tanza,25052.27,7,1,9/16/2025,11/23/2025
+881,PRS,Les Paul,Acoustic,Mahogany,New,Cash,Imus,50776.88,5,3,6/3/2024,2/14/2025
+882,Yamaha,Flaying V,Acoustic,Mahogany,New,Cash,Imus,21338.0,1,3,4/7/2026,3/22/2024
+883,Fender,Les Paul,Acoustic,Maple,Used,Credit Card,Imus,60882.32,3,2,8/5/2025,4/2/2025
+884,Fender,Flaying V,Acoustic,Maple,Used,Credit Card,Bacoor,42010.3,3,1,12/28/2024,4/18/2025
+885,PRS,Flaying V,Electric,Alder,Used,Credit Card,Bacoor,78569.61,5,3,1/2/2026,11/5/2025
+886,PRS,Flaying V,Electric,Rosewood,New,Cash,Imus,13558.87,10,4,6/22/2024,2/21/2025
+887,Ibanez,RG,Bass,Maple,Used,PayPal,Tanza,93650.56,9,3,2/2/2024,1/7/2026
+888,Yamaha,RG,Bass,Maple,Used,PayPal,Trece,13879.95,6,5,4/25/2026,3/1/2024
+889,PRS,RG,Electric,Maple,Refurbished,PayPal,Imus,55331.04,7,4,5/1/2026,8/27/2025
+890,Yamaha,Flaying V,Bass,Alder,New,Credit Card,Imus,46204.1,9,4,1/3/2024,4/4/2024
+891,Ibanez,Les Paul,Electric,Maple,New,Cash,Bacoor,74346.27,9,1,7/15/2025,10/1/2025
+892,Fender,Stratocaster,Electric,Alder,Refurbished,Credit Card,Bacoor,93081.93,2,2,7/31/2025,7/1/2024
+893,Fender,RG,Bass,Maple,New,PayPal,Imus,23353.0,7,2,6/24/2025,11/27/2025
+894,PRS,RG,Acoustic,Rosewood,Refurbished,Credit Card,Imus,60916.53,3,1,3/28/2026,2/22/2024
+895,PRS,RG,Electric,Maple,New,Credit Card,Dasma,95132.15,1,1,5/31/2024,1/28/2025
+896,Fender,RG,Electric,Mahogany,Refurbished,Cash,Dasma,39589.64,7,3,4/21/2024,3/9/2026
+897,Yamaha,Flaying V,Bass,Maple,New,PayPal,Dasma,95028.93,7,4,9/21/2024,6/20/2025
+898,Ibanez,Stratocaster,Bass,Rosewood,Used,Cash,Tanza,34070.07,3,4,8/22/2025,12/13/2025
+899,Fender,Flaying V,Acoustic,Alder,Refurbished,Cash,Tanza,50410.89,3,3,1/20/2026,3/28/2024
+900,Fender,RG,Electric,Maple,New,PayPal,Bacoor,86495.34,10,4,2/13/2025,9/27/2024
+901,Yamaha,Les Paul,Electric,Mahogany,Used,PayPal,Tanza,85311.79,10,5,2/3/2024,6/1/2024
+902,Ibanez,Stratocaster,Acoustic,Rosewood,Used,PayPal,Tanza,68476.89,2,4,8/18/2025,7/11/2025
+903,Yamaha,RG,Bass,Rosewood,New,Cash,Tanza,87611.75,1,3,2/8/2025,5/22/2024
+904,Ibanez,RG,Bass,Rosewood,Used,Credit Card,Imus,73736.27,9,3,2/24/2025,11/24/2025
+905,Ibanez,RG,Acoustic,Rosewood,Used,Cash,Bacoor,58312.61,10,3,2/2/2024,4/19/2025
+906,Yamaha,Stratocaster,Bass,Rosewood,New,PayPal,Imus,20966.86,8,3,9/8/2025,11/26/2024
+907,Ibanez,RG,Electric,Maple,Refurbished,PayPal,Trece,46117.64,10,5,1/10/2024,2/23/2026
+908,Yamaha,Les Paul,Bass,Maple,Used,PayPal,Tanza,91156.68,8,4,7/2/2024,2/18/2025
+909,Yamaha,Les Paul,Acoustic,Rosewood,New,Cash,Tanza,49855.68,8,4,12/10/2024,1/12/2024
+910,Fender,Les Paul,Acoustic,Mahogany,New,Cash,Bacoor,28490.92,6,2,8/5/2025,7/6/2024
+911,PRS,Flaying V,Electric,Maple,Used,PayPal,Tanza,85437.6,1,3,1/14/2026,5/6/2025
+912,Gibson,Stratocaster,Acoustic,Maple,Used,Cash,Imus,60100.1,6,3,9/11/2024,3/26/2026
+913,Fender,Les Paul,Bass,Alder,Refurbished,Credit Card,Tanza,24101.26,9,2,3/23/2026,5/12/2024
+914,Gibson,RG,Electric,Mahogany,Used,Cash,Tanza,36553.22,8,2,12/21/2024,3/7/2024
+915,Yamaha,Flaying V,Electric,Mahogany,Used,PayPal,Trece,7579.6,8,2,8/2/2025,7/20/2025
+916,Fender,RG,Acoustic,Mahogany,Refurbished,Credit Card,Imus,97387.38,5,4,5/19/2025,3/24/2024
+917,Yamaha,Les Paul,Bass,Alder,New,Credit Card,Imus,97695.01,7,4,4/14/2025,5/13/2025
+918,Ibanez,RG,Acoustic,Mahogany,New,Cash,Imus,22327.52,2,5,1/20/2026,9/11/2025
+919,Ibanez,RG,Acoustic,Mahogany,Refurbished,Cash,Trece,84939.08,8,4,1/2/2024,4/10/2024
+920,Ibanez,Stratocaster,Acoustic,Rosewood,Refurbished,Credit Card,Trece,8621.94,2,4,5/18/2024,11/20/2025
+921,Yamaha,Flaying V,Bass,Mahogany,New,Credit Card,Dasma,45083.52,9,5,12/7/2025,9/20/2024
+922,Yamaha,RG,Acoustic,Maple,Used,Credit Card,Dasma,31203.44,9,1,8/19/2025,9/10/2024
+923,Yamaha,Stratocaster,Electric,Rosewood,Refurbished,Cash,Imus,54769.75,6,2,1/28/2024,3/20/2025
+924,Yamaha,RG,Electric,Maple,Refurbished,Cash,Imus,39694.78,4,1,6/4/2025,6/25/2024
+925,Gibson,Les Paul,Acoustic,Rosewood,New,Credit Card,Trece,29994.29,6,3,9/17/2025,7/27/2025
+926,Gibson,Les Paul,Acoustic,Mahogany,Used,Credit Card,Trece,18431.97,2,4,3/25/2025,5/26/2024
+927,Gibson,Les Paul,Electric,Alder,Used,Credit Card,Bacoor,97444.16,1,5,2/16/2024,5/4/2024
+928,Fender,Flaying V,Bass,Alder,Refurbished,Cash,Imus,67909.36,2,5,4/10/2024,12/26/2024
+929,PRS,Flaying V,Bass,Mahogany,Refurbished,Cash,Bacoor,26077.84,1,3,9/10/2024,6/27/2025
+930,Ibanez,RG,Electric,Alder,Refurbished,PayPal,Trece,68519.03,3,1,12/23/2025,1/9/2026
+931,Fender,Stratocaster,Acoustic,Mahogany,Refurbished,PayPal,Dasma,59862.16,8,4,4/24/2025,5/27/2025
+932,Fender,Flaying V,Acoustic,Maple,New,Credit Card,Dasma,12740.82,1,3,10/14/2024,5/15/2025
+933,Ibanez,Flaying V,Bass,Alder,New,Cash,Tanza,64224.77,8,4,12/11/2025,4/22/2024
+934,Fender,RG,Electric,Mahogany,Used,Credit Card,Tanza,19172.63,10,3,3/23/2025,7/8/2025
+935,Ibanez,RG,Bass,Rosewood,Refurbished,Credit Card,Dasma,85637.6,6,1,6/14/2024,10/13/2025
+936,PRS,RG,Electric,Mahogany,Refurbished,PayPal,Dasma,34331.04,6,4,11/2/2025,4/17/2025
+937,Fender,Stratocaster,Electric,Mahogany,Refurbished,Credit Card,Trece,27451.41,2,3,11/9/2024,3/7/2025
+938,Yamaha,RG,Electric,Maple,Used,Credit Card,Bacoor,64264.04,10,5,9/24/2025,10/18/2025
+939,Fender,Les Paul,Electric,Rosewood,Used,Credit Card,Imus,51354.24,10,2,3/9/2024,7/26/2025
+940,PRS,Flaying V,Electric,Rosewood,Refurbished,Credit Card,Trece,87809.01,3,1,11/25/2025,6/26/2024
+941,Fender,RG,Electric,Mahogany,Used,Credit Card,Trece,31754.4,6,2,4/17/2026,4/10/2024
+942,Ibanez,Les Paul,Acoustic,Maple,Refurbished,Credit Card,Tanza,34897.23,4,5,10/29/2025,5/8/2025
+943,PRS,Les Paul,Electric,Rosewood,New,Cash,Trece,6101.53,3,3,10/11/2024,12/23/2025
+944,Gibson,Les Paul,Bass,Alder,Refurbished,Cash,Bacoor,61472.28,7,4,2/21/2024,9/28/2025
+945,PRS,Stratocaster,Electric,Mahogany,Used,PayPal,Imus,61499.88,4,3,3/12/2024,6/16/2024
+946,Gibson,Stratocaster,Bass,Alder,New,Credit Card,Imus,54020.81,10,4,3/7/2024,9/20/2024
+947,Fender,Les Paul,Acoustic,Alder,Refurbished,Credit Card,Dasma,76730.64,2,1,2/15/2025,4/15/2026
+948,Fender,RG,Bass,Alder,Refurbished,Credit Card,Trece,14113.57,1,4,5/15/2025,10/28/2025
+949,Gibson,Flaying V,Bass,Mahogany,Refurbished,PayPal,Trece,58916.01,9,1,8/18/2025,5/14/2025
+950,Fender,Les Paul,Acoustic,Rosewood,Used,PayPal,Imus,17515.51,9,4,10/4/2025,4/6/2026
+951,PRS,RG,Acoustic,Rosewood,New,PayPal,Imus,37949.54,6,2,2/23/2025,2/13/2026
+952,Fender,RG,Bass,Mahogany,Refurbished,Cash,Tanza,98081.71,6,2,3/16/2026,4/1/2026
+953,PRS,Les Paul,Electric,Maple,Used,Credit Card,Imus,38789.04,6,4,7/14/2024,2/24/2024
+954,Yamaha,RG,Electric,Maple,Used,PayPal,Imus,20059.24,4,1,6/25/2024,1/4/2024
+955,PRS,Stratocaster,Acoustic,Maple,Refurbished,Cash,Bacoor,94731.7,3,3,5/17/2025,2/14/2025
+956,Gibson,RG,Bass,Mahogany,Used,Cash,Bacoor,74472.63,1,4,3/3/2025,4/30/2024
+957,Fender,RG,Electric,Maple,New,Credit Card,Tanza,84856.33,8,4,7/14/2024,9/19/2025
+958,Ibanez,Les Paul,Bass,Mahogany,Refurbished,PayPal,Tanza,49011.12,1,1,1/13/2025,8/10/2025
+959,Gibson,Flaying V,Electric,Maple,Used,PayPal,Trece,56052.15,4,1,2/16/2025,4/7/2026
+960,PRS,Stratocaster,Electric,Rosewood,Refurbished,Cash,Dasma,45900.28,9,2,1/3/2024,7/20/2025
+961,Yamaha,RG,Electric,Mahogany,Used,Cash,Dasma,98437.36,2,2,1/14/2024,6/26/2025
+962,Yamaha,Les Paul,Electric,Rosewood,Used,PayPal,Bacoor,28998.14,10,2,12/7/2024,12/20/2025
+963,Gibson,Les Paul,Electric,Alder,Used,Cash,Dasma,38065.77,3,1,4/1/2026,10/22/2025
+964,Gibson,Stratocaster,Electric,Alder,Refurbished,PayPal,Trece,93522.24,2,1,1/1/2025,12/1/2024
+965,Fender,RG,Acoustic,Maple,Used,PayPal,Imus,9005.51,6,1,2/26/2024,2/5/2025
+966,Yamaha,Les Paul,Bass,Rosewood,Refurbished,Credit Card,Trece,92885.58,10,5,3/15/2024,4/22/2025
+967,Fender,Les Paul,Bass,Alder,Refurbished,PayPal,Dasma,33603.01,4,1,3/8/2024,12/6/2024
+968,Ibanez,Stratocaster,Acoustic,Maple,Used,Cash,Tanza,34243.65,4,4,11/26/2024,4/19/2024
+969,PRS,Stratocaster,Electric,Rosewood,Refurbished,Credit Card,Trece,27890.74,6,4,1/3/2024,3/2/2024
+970,PRS,Stratocaster,Acoustic,Mahogany,New,Cash,Bacoor,10503.43,6,1,11/12/2025,3/20/2025
+971,Ibanez,Les Paul,Acoustic,Maple,New,Cash,Imus,24292.07,5,3,12/6/2025,11/10/2025
+972,Yamaha,Les Paul,Electric,Mahogany,New,Credit Card,Imus,66317.67,3,4,2/26/2025,8/17/2024
+973,Fender,Flaying V,Acoustic,Rosewood,Used,PayPal,Tanza,12539.0,4,3,2/17/2024,7/8/2024
+974,Ibanez,Stratocaster,Electric,Alder,New,Credit Card,Trece,71269.8,2,5,1/22/2026,12/21/2024
+975,Yamaha,RG,Acoustic,Alder,Refurbished,PayPal,Bacoor,66229.46,10,2,4/7/2024,4/16/2026
+976,Fender,Les Paul,Electric,Rosewood,Refurbished,Cash,Dasma,26817.86,2,3,7/19/2024,2/6/2025
+977,Gibson,Stratocaster,Acoustic,Mahogany,New,PayPal,Imus,51833.37,9,2,5/28/2025,4/24/2024
+978,Fender,Flaying V,Acoustic,Maple,Refurbished,PayPal,Imus,20106.04,10,5,11/29/2025,1/16/2024
+979,Ibanez,Les Paul,Electric,Maple,Used,Cash,Tanza,54793.0,9,4,12/21/2025,12/1/2025
+980,PRS,Stratocaster,Electric,Alder,New,Cash,Bacoor,8277.96,1,3,8/20/2025,5/12/2025
+981,Ibanez,Flaying V,Acoustic,Mahogany,New,Credit Card,Dasma,59204.61,2,1,2/4/2026,4/29/2026
+982,PRS,Stratocaster,Bass,Maple,Used,Cash,Dasma,14216.43,5,2,10/29/2025,10/9/2025
+983,Ibanez,Flaying V,Electric,Rosewood,Used,PayPal,Imus,37674.17,2,4,7/5/2025,12/13/2024
+984,PRS,Flaying V,Electric,Mahogany,Used,Credit Card,Bacoor,72868.0,2,3,3/10/2025,12/2/2025
+985,Gibson,Stratocaster,Acoustic,Mahogany,Refurbished,PayPal,Trece,32539.52,5,4,8/24/2024,10/24/2024
+986,PRS,Stratocaster,Electric,Alder,Refurbished,Credit Card,Tanza,86483.95,8,3,3/9/2026,10/25/2025
+987,Ibanez,Les Paul,Electric,Maple,Used,PayPal,Tanza,44496.8,10,1,1/20/2026,3/20/2025
+988,Fender,Les Paul,Bass,Maple,Refurbished,Cash,Imus,25533.74,7,3,5/9/2024,5/8/2024
+989,Fender,Flaying V,Bass,Maple,Used,Credit Card,Dasma,32427.26,8,4,10/15/2025,2/19/2024
+990,Yamaha,Flaying V,Electric,Maple,New,Cash,Dasma,13598.29,2,3,8/29/2025,2/12/2024
+991,Fender,Flaying V,Acoustic,Alder,Refurbished,PayPal,Dasma,24145.7,9,4,9/5/2024,4/10/2025
+992,Fender,Stratocaster,Bass,Alder,Refurbished,Cash,Tanza,69361.44,6,4,2/9/2025,6/20/2024
+993,Yamaha,Flaying V,Acoustic,Maple,Used,Credit Card,Imus,57528.92,5,3,2/22/2025,9/21/2025
+994,Yamaha,Les Paul,Acoustic,Mahogany,Refurbished,Credit Card,Trece,80753.15,2,3,4/16/2026,2/16/2026
+995,Ibanez,RG,Electric,Mahogany,Used,PayPal,Bacoor,71826.33,8,3,8/22/2024,2/12/2024
+996,Yamaha,Les Paul,Bass,Mahogany,Refurbished,Cash,Dasma,28171.13,7,2,1/12/2024,5/23/2024
+997,Yamaha,Flaying V,Bass,Mahogany,Refurbished,Credit Card,Dasma,30806.63,2,1,2/1/2024,4/25/2026
+998,Ibanez,Flaying V,Electric,Alder,Used,Cash,Dasma,37682.72,6,5,6/12/2025,5/9/2025
+999,Gibson,Stratocaster,Acoustic,Rosewood,Refurbished,PayPal,Trece,75989.04,3,2,5/15/2024,7/31/2025
+1000,Fender,Les Paul,Electric,Alder,New,Cash,Dasma,42227.71,5,2,12/23/2024,9/24/2025
